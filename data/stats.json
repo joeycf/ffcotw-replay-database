@@ -1,8 +1,8 @@
 {
   "totals": {
-    "replays": 5378,
+    "replays": 5382,
     "characters": 33,
-    "players": 2322,
+    "players": 2323,
     "byPatch": {
       "2025-02-20": 65,
       "2025-03-26": 86,
@@ -32,21 +32,23 @@
       "3.1.2": 114,
       "3.1.3": 142,
       "3.2.2": 327,
-      "3.3.2": 439
+      "3.3.2": 443
     }
   },
   "characterUsage": {
-    "kenshiro": 354,
+    "kenshiro": 355,
+    "blue-mary": 217,
+    "mai-shiranui": 289,
+    "ken": 455,
+    "terry-bogard": 629,
+    "rick-strowd": 246,
+    "tizoc": 463,
     "kim-kaphwan": 239,
-    "tizoc": 462,
-    "blue-mary": 215,
-    "terry-bogard": 628,
     "nightmare-geese": 276,
     "wolfgang-krauser": 330,
     "gato": 382,
     "joe-higashi": 253,
     "duck-king": 198,
-    "mai-shiranui": 288,
     "mr-karate": 492,
     "vox-reaper": 352,
     "manjiro-sano": 166,
@@ -58,8 +60,6 @@
     "kim-dong-hwan": 240,
     "kain-r-heinlein": 462,
     "rock-howard": 594,
-    "ken": 454,
-    "rick-strowd": 245,
     "marco-rodrigues": 355,
     "hotaru-futaba": 389,
     "preecha": 320,
@@ -733,17 +733,19 @@
       "b-jenet": 7
     },
     "3.3.2": {
-      "kenshiro": 34,
+      "kenshiro": 35,
+      "blue-mary": 13,
+      "mai-shiranui": 16,
+      "ken": 18,
+      "terry-bogard": 19,
+      "rick-strowd": 23,
+      "tizoc": 32,
       "kim-kaphwan": 71,
-      "tizoc": 31,
-      "blue-mary": 11,
-      "terry-bogard": 18,
       "nightmare-geese": 24,
       "wolfgang-krauser": 26,
       "gato": 16,
       "joe-higashi": 18,
       "duck-king": 23,
-      "mai-shiranui": 15,
       "mr-karate": 55,
       "vox-reaper": 14,
       "manjiro-sano": 166,
@@ -755,8 +757,6 @@
       "kim-dong-hwan": 5,
       "kain-r-heinlein": 15,
       "rock-howard": 28,
-      "ken": 17,
-      "rick-strowd": 22,
       "marco-rodrigues": 5,
       "hotaru-futaba": 9,
       "preecha": 8,
@@ -771,6 +771,43 @@
   "playerCharacters": {
     "123456": {
       "marco-rodrigues": 1
+    },
+    "kilbill": {
+      "kenshiro": 1
+    },
+    "alexviii": {
+      "blue-mary": 3
+    },
+    "tristero": {
+      "mai-shiranui": 1,
+      "joe-higashi": 3
+    },
+    "jjxc": {
+      "ken": 7
+    },
+    "alex-viii": {
+      "blue-mary": 3
+    },
+    "fer": {
+      "terry-bogard": 1,
+      "kim-dong-hwan": 3
+    },
+    "plsx": {
+      "rick-strowd": 12,
+      "nightmare-geese": 56,
+      "joe-higashi": 23,
+      "duck-king": 4,
+      "kenshiro": 3,
+      "mr-karate": 1,
+      "wolfgang-krauser": 3,
+      "vox-reaper": 16
+    },
+    "griffon-legend": {
+      "tizoc": 48,
+      "kim-jae-hoon": 23,
+      "kim-kaphwan": 3,
+      "duck-king": 17,
+      "mr-karate": 2
     },
     "skeme": {
       "kenshiro": 5,
@@ -792,9 +829,6 @@
     },
     "kbzon": {
       "tizoc": 43
-    },
-    "alex-viii": {
-      "blue-mary": 2
     },
     "dark-king": {
       "terry-bogard": 26
@@ -990,13 +1024,6 @@
       "b-jenet": 1,
       "tizoc": 1
     },
-    "griffon-legend": {
-      "tizoc": 47,
-      "kim-jae-hoon": 23,
-      "kim-kaphwan": 3,
-      "duck-king": 17,
-      "mr-karate": 2
-    },
     "miyaasuka": {
       "manjiro-sano": 1,
       "b-jenet": 3
@@ -1090,16 +1117,6 @@
       "andy-bogard": 1,
       "nightmare-geese": 1,
       "hokutomaru": 22
-    },
-    "plsx": {
-      "nightmare-geese": 56,
-      "joe-higashi": 23,
-      "rick-strowd": 11,
-      "duck-king": 4,
-      "kenshiro": 3,
-      "mr-karate": 1,
-      "wolfgang-krauser": 3,
-      "vox-reaper": 16
     },
     "yumoto": {
       "hotaru-futaba": 2
@@ -1195,9 +1212,6 @@
     },
     "g10gamers": {
       "tizoc": 4
-    },
-    "alexviii": {
-      "blue-mary": 2
     },
     "pugera": {
       "duck-king": 7,
@@ -1858,9 +1872,6 @@
     "dirtcheaper": {
       "mr-karate": 1
     },
-    "tristero": {
-      "joe-higashi": 3
-    },
     "usami": {
       "rock-howard": 1
     },
@@ -2082,9 +2093,6 @@
     },
     "vleoh": {
       "hotaru-futaba": 1
-    },
-    "jjxc": {
-      "ken": 6
     },
     "kuu": {
       "manjiro-sano": 3,
@@ -5111,9 +5119,6 @@
     },
     "high-level-replay-madkof": {
       "wolfgang-krauser": 1
-    },
-    "fer": {
-      "kim-dong-hwan": 3
     },
     "six-seven": {
       "wolfgang-krauser": 1
