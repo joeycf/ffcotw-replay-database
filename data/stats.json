@@ -1,8 +1,8 @@
 {
   "totals": {
-    "replays": 5386,
+    "replays": 5389,
     "characters": 33,
-    "players": 2325,
+    "players": 2328,
     "byPatch": {
       "2025-02-20": 65,
       "2025-03-26": 86,
@@ -32,28 +32,28 @@
       "3.1.2": 114,
       "3.1.3": 142,
       "3.2.2": 327,
-      "3.3.2": 447
+      "3.3.2": 450
     }
   },
   "characterUsage": {
-    "kim-kaphwan": 240,
-    "joe-higashi": 255,
+    "kevin-rian": 297,
+    "joe-higashi": 256,
+    "kenshiro": 356,
+    "kim-kaphwan": 241,
+    "manjiro-sano": 167,
+    "mai-shiranui": 290,
     "nightmare-geese": 277,
     "terry-bogard": 630,
     "ken": 456,
     "duck-king": 199,
     "rick-strowd": 247,
-    "kenshiro": 355,
     "blue-mary": 217,
-    "mai-shiranui": 289,
     "tizoc": 463,
     "wolfgang-krauser": 330,
     "gato": 382,
     "mr-karate": 492,
     "vox-reaper": 352,
-    "manjiro-sano": 166,
     "chun-li": 315,
-    "kevin-rian": 296,
     "ken-ryuguji": 113,
     "billy-kane": 367,
     "hokutomaru": 297,
@@ -733,24 +733,24 @@
       "b-jenet": 7
     },
     "3.3.2": {
-      "kim-kaphwan": 72,
-      "joe-higashi": 20,
+      "kevin-rian": 24,
+      "joe-higashi": 21,
+      "kenshiro": 36,
+      "kim-kaphwan": 73,
+      "manjiro-sano": 167,
+      "mai-shiranui": 17,
       "nightmare-geese": 25,
       "terry-bogard": 20,
       "ken": 19,
       "duck-king": 24,
       "rick-strowd": 24,
-      "kenshiro": 35,
       "blue-mary": 13,
-      "mai-shiranui": 16,
       "tizoc": 32,
       "wolfgang-krauser": 26,
       "gato": 16,
       "mr-karate": 55,
       "vox-reaper": 14,
-      "manjiro-sano": 166,
       "chun-li": 13,
-      "kevin-rian": 23,
       "ken-ryuguji": 113,
       "billy-kane": 12,
       "hokutomaru": 1,
@@ -771,6 +771,29 @@
   "playerCharacters": {
     "123456": {
       "marco-rodrigues": 1
+    },
+    "btbziol": {
+      "kevin-rian": 1
+    },
+    "kidpunk": {
+      "joe-higashi": 5
+    },
+    "skeme": {
+      "kenshiro": 6,
+      "rick-strowd": 1,
+      "hokutomaru": 3,
+      "preecha": 1,
+      "rock-howard": 7
+    },
+    "tzk-zeus": {
+      "kim-kaphwan": 3,
+      "mr-big": 13
+    },
+    "dragon-legend": {
+      "manjiro-sano": 1
+    },
+    "lkiller": {
+      "mai-shiranui": 1
     },
     "zeus": {
       "kim-kaphwan": 9,
@@ -839,13 +862,6 @@
       "kim-kaphwan": 3,
       "duck-king": 17,
       "mr-karate": 2
-    },
-    "skeme": {
-      "kenshiro": 5,
-      "rick-strowd": 1,
-      "hokutomaru": 3,
-      "preecha": 1,
-      "rock-howard": 7
     },
     "player2": {
       "kim-kaphwan": 1,
@@ -1606,10 +1622,6 @@
     },
     "commonsense": {
       "kim-jae-hoon": 3
-    },
-    "tzk-zeus": {
-      "kim-kaphwan": 2,
-      "mr-big": 13
     },
     "cientifikof": {
       "cristiano-ronaldo": 1,
@@ -2489,9 +2501,6 @@
     },
     "rene": {
       "mr-big": 1
-    },
-    "kidpunk": {
-      "joe-higashi": 4
     },
     "seis-mx": {
       "mr-karate": 1,
