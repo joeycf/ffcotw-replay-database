@@ -1,8 +1,8 @@
 {
   "totals": {
-    "replays": 5389,
+    "replays": 5396,
     "characters": 33,
-    "players": 2328,
+    "players": 2330,
     "byPatch": {
       "2025-02-20": 65,
       "2025-03-26": 86,
@@ -26,47 +26,47 @@
       "2.0.2": 84,
       "2.0.3": 27,
       "2.1.2": 276,
-      "2.2.0": 291,
+      "2.2.0": 290,
       "3.0.0": 218,
       "3.0.1": 219,
       "3.1.2": 114,
       "3.1.3": 142,
       "3.2.2": 327,
-      "3.3.2": 450
+      "3.3.2": 458
     }
   },
   "characterUsage": {
+    "blue-mary": 218,
+    "chun-li": 317,
+    "kim-kaphwan": 242,
+    "kenshiro": 356,
+    "kim-jae-hoon": 198,
+    "gato": 384,
+    "cristiano-ronaldo": 364,
+    "mai-shiranui": 291,
+    "ken-ryuguji": 116,
+    "mr-karate": 493,
+    "wolfgang-krauser": 331,
+    "tizoc": 464,
     "kevin-rian": 297,
     "joe-higashi": 256,
-    "kenshiro": 356,
-    "kim-kaphwan": 241,
     "manjiro-sano": 167,
-    "mai-shiranui": 290,
     "nightmare-geese": 277,
     "terry-bogard": 630,
     "ken": 456,
     "duck-king": 199,
     "rick-strowd": 247,
-    "blue-mary": 217,
-    "tizoc": 463,
-    "wolfgang-krauser": 330,
-    "gato": 382,
-    "mr-karate": 492,
     "vox-reaper": 352,
-    "chun-li": 315,
-    "ken-ryuguji": 113,
     "billy-kane": 367,
     "hokutomaru": 297,
-    "kim-dong-hwan": 240,
+    "kim-dong-hwan": 239,
     "kain-r-heinlein": 462,
     "rock-howard": 594,
     "marco-rodrigues": 355,
     "hotaru-futaba": 389,
     "preecha": 320,
-    "cristiano-ronaldo": 363,
     "mr-big": 267,
     "andy-bogard": 342,
-    "kim-jae-hoon": 197,
     "b-jenet": 311,
     "salvatore-ganacci": 203
   },
@@ -553,7 +553,7 @@
       "hotaru-futaba": 9,
       "ken": 20,
       "blue-mary": 12,
-      "kenshiro": 188,
+      "kenshiro": 187,
       "rock-howard": 32,
       "gato": 11,
       "mr-big": 18,
@@ -570,7 +570,7 @@
       "kim-jae-hoon": 5,
       "joe-higashi": 14,
       "kevin-rian": 6,
-      "kim-dong-hwan": 15,
+      "kim-dong-hwan": 14,
       "cristiano-ronaldo": 15,
       "vox-reaper": 10,
       "kain-r-heinlein": 5,
@@ -733,25 +733,27 @@
       "b-jenet": 7
     },
     "3.3.2": {
+      "blue-mary": 14,
+      "chun-li": 15,
+      "kim-kaphwan": 74,
+      "kenshiro": 37,
+      "kim-jae-hoon": 13,
+      "gato": 18,
+      "cristiano-ronaldo": 26,
+      "mai-shiranui": 18,
+      "ken-ryuguji": 116,
+      "mr-karate": 56,
+      "wolfgang-krauser": 27,
+      "tizoc": 33,
       "kevin-rian": 24,
       "joe-higashi": 21,
-      "kenshiro": 36,
-      "kim-kaphwan": 73,
       "manjiro-sano": 167,
-      "mai-shiranui": 17,
       "nightmare-geese": 25,
       "terry-bogard": 20,
       "ken": 19,
       "duck-king": 24,
       "rick-strowd": 24,
-      "blue-mary": 13,
-      "tizoc": 32,
-      "wolfgang-krauser": 26,
-      "gato": 16,
-      "mr-karate": 55,
       "vox-reaper": 14,
-      "chun-li": 13,
-      "ken-ryuguji": 113,
       "billy-kane": 12,
       "hokutomaru": 1,
       "kim-dong-hwan": 5,
@@ -760,10 +762,8 @@
       "marco-rodrigues": 5,
       "hotaru-futaba": 9,
       "preecha": 8,
-      "cristiano-ronaldo": 25,
       "mr-big": 18,
       "andy-bogard": 15,
-      "kim-jae-hoon": 12,
       "b-jenet": 9,
       "salvatore-ganacci": 6
     }
@@ -771,6 +771,113 @@
   "playerCharacters": {
     "123456": {
       "marco-rodrigues": 1
+    },
+    "maestromatt": {
+      "blue-mary": 2,
+      "gato": 1
+    },
+    "soriku": {
+      "chun-li": 55,
+      "duck-king": 1
+    },
+    "nichotapia": {
+      "kim-kaphwan": 4,
+      "kim-jae-hoon": 4,
+      "ken": 1
+    },
+    "godo": {
+      "kenshiro": 1
+    },
+    "haregoro": {
+      "kim-jae-hoon": 3,
+      "wolfgang-krauser": 11,
+      "joe-higashi": 19,
+      "ken-ryuguji": 8,
+      "manjiro-sano": 3,
+      "kim-kaphwan": 1,
+      "duck-king": 3,
+      "rick-strowd": 1,
+      "kim-dong-hwan": 36,
+      "mr-karate": 2,
+      "nightmare-geese": 1
+    },
+    "asdfg": {
+      "gato": 10
+    },
+    "maurik11111": {
+      "cristiano-ronaldo": 1,
+      "salvatore-ganacci": 1
+    },
+    "vermicl": {
+      "mai-shiranui": 1,
+      "manjiro-sano": 1,
+      "b-jenet": 1
+    },
+    "panpina": {
+      "ken-ryuguji": 8,
+      "rock-howard": 1,
+      "manjiro-sano": 7,
+      "mr-karate": 6,
+      "kim-kaphwan": 4,
+      "duck-king": 8,
+      "ken": 16,
+      "rick-strowd": 16,
+      "mr-big": 8,
+      "kenshiro": 11,
+      "wolfgang-krauser": 4,
+      "blue-mary": 9,
+      "nightmare-geese": 3,
+      "preecha": 2,
+      "billy-kane": 1,
+      "kim-jae-hoon": 4,
+      "vox-reaper": 45,
+      "chun-li": 4,
+      "joe-higashi": 1
+    },
+    "ferno": {
+      "ken-ryuguji": 49,
+      "wolfgang-krauser": 26,
+      "kim-kaphwan": 44,
+      "manjiro-sano": 1,
+      "terry-bogard": 2,
+      "mr-karate": 16,
+      "duck-king": 34,
+      "kenshiro": 27,
+      "kim-jae-hoon": 7,
+      "rick-strowd": 19,
+      "salvatore-ganacci": 20,
+      "mr-big": 18,
+      "nightmare-geese": 15,
+      "blue-mary": 17,
+      "cristiano-ronaldo": 1,
+      "kim-dong-hwan": 13,
+      "kevin-rian": 4,
+      "mai-shiranui": 1,
+      "joe-higashi": 2,
+      "andy-bogard": 10,
+      "marco-rodrigues": 8,
+      "b-jenet": 1,
+      "tizoc": 1
+    },
+    "elmaza": {
+      "mr-karate": 9,
+      "gato": 4,
+      "billy-kane": 19,
+      "preecha": 3,
+      "rock-howard": 16,
+      "terry-bogard": 1,
+      "marco-rodrigues": 1,
+      "hotaru-futaba": 1
+    },
+    "kakunoji": {
+      "ken-ryuguji": 1,
+      "kim-jae-hoon": 1
+    },
+    "yacopter": {
+      "wolfgang-krauser": 1
+    },
+    "dracov": {
+      "tizoc": 89
     },
     "btbziol": {
       "kevin-rian": 1
@@ -877,22 +984,6 @@
     "ratao-sarrant": {
       "nightmare-geese": 8
     },
-    "haregoro": {
-      "wolfgang-krauser": 11,
-      "joe-higashi": 19,
-      "ken-ryuguji": 8,
-      "manjiro-sano": 3,
-      "kim-kaphwan": 1,
-      "duck-king": 3,
-      "rick-strowd": 1,
-      "kim-dong-hwan": 36,
-      "mr-karate": 2,
-      "kim-jae-hoon": 2,
-      "nightmare-geese": 1
-    },
-    "asdfg": {
-      "gato": 8
-    },
     "fffff": {
       "joe-higashi": 6,
       "preecha": 16,
@@ -986,40 +1077,9 @@
       "joe-higashi": 1,
       "marco-rodrigues": 2
     },
-    "panpina": {
-      "rock-howard": 1,
-      "manjiro-sano": 7,
-      "ken-ryuguji": 7,
-      "mr-karate": 6,
-      "kim-kaphwan": 4,
-      "duck-king": 8,
-      "ken": 16,
-      "rick-strowd": 16,
-      "mr-big": 8,
-      "kenshiro": 11,
-      "wolfgang-krauser": 4,
-      "blue-mary": 9,
-      "nightmare-geese": 3,
-      "preecha": 2,
-      "billy-kane": 1,
-      "kim-jae-hoon": 4,
-      "vox-reaper": 45,
-      "chun-li": 4,
-      "joe-higashi": 1
-    },
     "mtzerge": {
       "duck-king": 1,
       "vox-reaper": 1
-    },
-    "elmaza": {
-      "gato": 4,
-      "mr-karate": 8,
-      "billy-kane": 19,
-      "preecha": 3,
-      "rock-howard": 16,
-      "terry-bogard": 1,
-      "marco-rodrigues": 1,
-      "hotaru-futaba": 1
     },
     "macho-sigma": {
       "mai-shiranui": 2
@@ -1035,38 +1095,9 @@
       "rock-howard": 2,
       "hotaru-futaba": 18
     },
-    "ferno": {
-      "ken-ryuguji": 48,
-      "wolfgang-krauser": 26,
-      "kim-kaphwan": 44,
-      "manjiro-sano": 1,
-      "terry-bogard": 2,
-      "mr-karate": 16,
-      "duck-king": 34,
-      "kenshiro": 27,
-      "kim-jae-hoon": 7,
-      "rick-strowd": 19,
-      "salvatore-ganacci": 20,
-      "mr-big": 18,
-      "nightmare-geese": 15,
-      "blue-mary": 17,
-      "cristiano-ronaldo": 1,
-      "kim-dong-hwan": 13,
-      "kevin-rian": 4,
-      "mai-shiranui": 1,
-      "joe-higashi": 2,
-      "andy-bogard": 10,
-      "marco-rodrigues": 8,
-      "b-jenet": 1,
-      "tizoc": 1
-    },
     "miyaasuka": {
       "manjiro-sano": 1,
       "b-jenet": 3
-    },
-    "vermicl": {
-      "manjiro-sano": 1,
-      "b-jenet": 1
     },
     "faalex": {
       "manjiro-sano": 25,
@@ -1103,11 +1134,6 @@
       "chun-li": 2,
       "kenshiro": 2,
       "nightmare-geese": 3
-    },
-    "nichotapia": {
-      "kim-kaphwan": 3,
-      "kim-jae-hoon": 4,
-      "ken": 1
     },
     "lexusrojo": {
       "nightmare-geese": 1
@@ -1173,10 +1199,6 @@
       "billy-kane": 1,
       "blue-mary": 2,
       "mr-big": 1
-    },
-    "soriku": {
-      "chun-li": 53,
-      "duck-king": 1
     },
     "galland": {
       "kain-r-heinlein": 9
@@ -1644,9 +1666,6 @@
       "hokutomaru": 1,
       "marco-rodrigues": 1
     },
-    "dracov": {
-      "tizoc": 88
-    },
     "minilord": {
       "mr-karate": 13,
       "ken-ryuguji": 1,
@@ -1822,9 +1841,6 @@
     },
     "beckz": {
       "rock-howard": 3
-    },
-    "maurik11111": {
-      "salvatore-ganacci": 1
     },
     "mike": {
       "manjiro-sano": 1
@@ -2740,9 +2756,6 @@
     "fairnm": {
       "kim-kaphwan": 1,
       "mr-karate": 1
-    },
-    "kakunoji": {
-      "kim-jae-hoon": 1
     },
     "syuji": {
       "kim-kaphwan": 1,
@@ -3885,7 +3898,6 @@
     },
     "crum": {
       "kim-dong-hwan": 1,
-      "kenshiro": 1,
       "rock-howard": 2
     },
     "assis-ft10-hard-l": {
@@ -4194,7 +4206,6 @@
     },
     "sosicknashfan": {
       "kenshiro": 5,
-      "kim-dong-hwan": 1,
       "chun-li": 7,
       "hotaru-futaba": 3,
       "wolfgang-krauser": 1,
@@ -5030,10 +5041,6 @@
       "nightmare-geese": 1,
       "andy-bogard": 5,
       "terry-bogard": 3
-    },
-    "maestromatt": {
-      "blue-mary": 1,
-      "gato": 1
     },
     "chriskof": {
       "wolfgang-krauser": 1
