@@ -1108,6 +1108,10 @@
     "handle": "Breo"
   },
   {
+    "id": "broly",
+    "handle": "BROLY"
+  },
+  {
     "id": "brother-bogard",
     "handle": "BROTHER BOGARD"
   },
@@ -1474,6 +1478,10 @@
   {
     "id": "cibernetico",
     "handle": "Cibernetico"
+  },
+  {
+    "id": "cibernetico-mx",
+    "handle": "CIBERNETICO MX"
   },
   {
     "id": "ciberneticomx",
@@ -2833,6 +2841,10 @@
   {
     "id": "ferno",
     "handle": "Ferno"
+  },
+  {
+    "id": "ferps",
+    "handle": "FERPS"
   },
   {
     "id": "fever",
@@ -6402,6 +6414,10 @@
     "handle": "MrKarate"
   },
   {
+    "id": "mrkohou",
+    "handle": "MRKOHOU"
+  },
+  {
     "id": "mrnaoki",
     "handle": "MrNaoki"
   },
@@ -6844,6 +6860,10 @@
   {
     "id": "notle-linc",
     "handle": "NOTLE LINC"
+  },
+  {
+    "id": "notpedro",
+    "handle": "NOTPEDRO"
   },
   {
     "id": "noukintarou",
