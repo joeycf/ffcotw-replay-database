@@ -131,9 +131,16 @@ export const SEASONS: SeasonBoundary[] = [
  * Every patch the vendor announced, oldest first.
  *
  * NEVER INVENT A VERSION TO FILL A SEQUENCE GAP. SNK announced no 1.1.0–1.1.2,
- * 1.3.0, 1.7.0, 1.7.1, 2.0.0, 2.1.0, 2.1.1, 3.1.0, 3.1.1, 3.2.0, 3.2.1, 3.3.0 or
- * 3.3.1. Those numbers are absent here on purpose; a reader noticing the gap is
- * the intended outcome.
+ * 1.3.0, 1.7.0, 1.7.1, 2.0.0, 2.1.0, 2.1.1, 3.1.0, 3.1.1, 3.2.0, 3.2.1, 3.3.0,
+ * 3.3.1, 3.4.0, 3.5.0, 3.5.1 or 3.5.2. Those numbers are absent here on purpose;
+ * a reader noticing the gap is the intended outcome.
+ *
+ * 3.5.2 looks real and is not. Ver.3.5.3's own page names its battle images
+ * ver3.5.2_battle_*, and two of the CMS post's translated headings (Traditional
+ * Chinese and Mexican Spanish) say 3.5.2. The page's heading, the English post
+ * and the URL all say 3.5.3, the feed carries no 3.5.2 post, and
+ * patchnotes/v3.5.2/ answered 404 on 2026-12-15. Those are copy-paste leftovers,
+ * not a patch.
  *
  * The two version-LESS rows are the beta builds and the launch build, for which
  * the vendor published no number at all. Checklist 4b's rule applies exactly
@@ -299,6 +306,20 @@ export const PATCHES: PatchBoundary[] = [
     url: 'https://www.snk-corp.co.jp/us/games/fatalfury-cotw/patchnotes/v3.3.2/',
     announcedOn: 'snk-news',
     note: 'Mikey & Draken · Ranked Phase 5',
+  },
+  {
+    version: '3.4.1',
+    start: '2026-11-16',
+    url: 'https://www.snk-corp.co.jp/us/games/fatalfury-cotw/patchnotes/v3.4.1/',
+    announcedOn: 'snk-news',
+    note: 'Laocorn Gaudeamus',
+  },
+  {
+    version: '3.5.3',
+    start: '2026-12-14',
+    url: 'https://www.snk-corp.co.jp/us/games/fatalfury-cotw/patchnotes/v3.5.3/',
+    announcedOn: 'snk-news',
+    note: 'Reina',
   },
 ];
 
