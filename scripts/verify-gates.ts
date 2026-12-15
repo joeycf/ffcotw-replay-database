@@ -302,15 +302,24 @@ const CONTROLS: Control[] = [
       sub('design/handoff/tokens.css', '--char-preecha: #5FD36A;', '--char-preecha: #1A3D20;'),
   },
   {
+    // SELF-CONTAINED. It re-gates a permanent base-roster fighter behind a
+    // far-future UNRELEASED row, so it needs no real announced fighter to exist
+    // and still works when UNRELEASED is empty. It used to put 'laocorn' into
+    // ROSTER; once he shipped, that failed only as "duplicate id laocorn", a PASS
+    // for the wrong reason, because the default assertion checks nothing but a
+    // non-zero exit. failsNaming() pins it to the rule it exists for. While any
+    // expiry is due, characters.ts exits before its roster checks, and this
+    // control then FAILS (wrong reason) instead of passing quietly.
     name: 'roster: an announced-but-unreleased fighter reaches the roster',
     cmd: ['tsx', 'scripts/characters.ts'],
-    files: ['data/characters.json', 'scripts/characters.ts'],
+    files: ['data/characters.json', 'scripts/expiries.ts'],
     inject: () =>
       sub(
-        'scripts/characters.ts',
-        '  // ── Season 3 · Destined for Revenge (2026) ─',
-        "  { id: 'laocorn', name: 'Laocorn', season: 3, released: '2026-11-30', aliases: [] },\n  // ── Season 3 ─",
+        'scripts/expiries.ts',
+        '  detect?: string[];\n}[] = [',
+        "  detect?: string[];\n}[] = [\n  { id: 'terry-bogard', releases: '2099-12-31' },",
       ),
+    assert: (r) => failsNaming(r, /terry-bogard is in ROSTER and in UNRELEASED/),
   },
 
   // ── emit: the two-schema boundary ────────────────────────────────────────

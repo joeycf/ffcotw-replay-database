@@ -45,11 +45,10 @@ import type { GameConfig } from '@engine/types';
  * Accents are transcribed from design/handoff/tokens.css (--char-*), the design
  * system's source of truth — scripts/characters.ts reads the same block when
  * building data/characters.json, so config and data cannot drift, and a roster
- * id with no token fails loud rather than shipping an unstyled fighter. The
- * handoff also carries --char-laocorn, which is deliberately ABSENT here: he is
- * announced but unreleased (Season 3, November 2026) and lives in UNRELEASED in
- * scripts/expiries.ts until he ships. Kim Kaphwan was promoted the same way when
- * he shipped (Ver.3.2.2, 2026-09-18). Mikey and Draken (Ver.3.3.2, 2026-10-19)
+ * id with no token fails loud rather than shipping an unstyled fighter. Kim
+ * Kaphwan (Ver.3.2.2, 2026-09-18) and Laocorn (Ver.3.4.1, 2026-11-16) waited in
+ * UNRELEASED (scripts/expiries.ts) with their handoff tokens already written,
+ * and were promoted when they shipped. Mikey and Draken (Ver.3.3.2, 2026-10-19)
  * were announced after the handoff, so their two accents are DERIVED in-session
  * by the handoff's own method — see tokens.css.
  */
@@ -82,7 +81,7 @@ export default defineAppConfig({
     },
     // No GameStatsPanels override ships, so the stats page's `beside-timeline`
     // anchor is empty — give the meta-over-time chart the whole row and, with
-    // the room, plot the top 8 of a 33-fighter roster.
+    // the room, plot the top 8 of a 34-fighter roster.
     stats: {
       metaTimelineTopN: 8,
       metaTimelineFullWidth: true,
@@ -149,6 +148,8 @@ export default defineAppConfig({
       // DERIVED 2026-10-30, not from the handoff — see tokens.css.
       'manjiro-sano': '#F0E2B8',
       'ken-ryuguji': '#E4DC3B',
+      // From the handoff (tokens.css --char-laocorn), not derived.
+      laocorn: '#D4AF37',
     },
     // Order matters: SourceBadge styles by index (0 = filled primary,
     // 1 = secondary outline, 2+ = warning outline). Ids mirror
@@ -239,10 +240,11 @@ export default defineAppConfig({
     // one every release so a gap gets PROMOTED to a real link the release after
     // they add it, instead of rotting as a hub fallback forever.
     //
-    // laocorn is listed although he is not on our roster yet: the day the
-    // UNRELEASED gate promotes him, the null is already here and his band cannot
-    // ship a dead link on day one. kim-kaphwan's null got there the same way,
-    // and so did the Tokyo Revengers pair's.
+    // laocorn's null went in before he shipped, so his band could not emit a
+    // dead link on promotion day; kim-kaphwan's and the Tokyo Revengers pair's
+    // got there the same way. The live verifier is dark (a 429 challenge), so a
+    // null leaves only on a browser hand check recorded in the engine's
+    // scripts/comboforge-verified.json.
     comboforge: {
       gameId: 'ffcotw',
       characters: {

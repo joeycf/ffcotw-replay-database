@@ -94,14 +94,15 @@ interface RosterEntry {
 }
 
 /**
- * Thirty-three released fighters. Two more are announced and NOT here — they
- * live in UNRELEASED in expiries.ts and arrive on release day: Laocorn
- * (November 2026) and December's unnamed slot.
+ * Thirty-four released fighters. One more is announced and NOT here — it lives
+ * in UNRELEASED in expiries.ts and arrives on release day: December's unnamed
+ * slot.
  *
- * Laocorn's accent is already in the design handoff, so he is a one-line
- * promotion, as Kaphwan was. The Tokyo Revengers pair were announced after the
- * handoff; their tokens were DERIVED on 2026-10-30 (see tokens.css). A roster
- * id with no token still exits 1 here, which is the intended behaviour.
+ * Laocorn's accent was already in the design handoff, so his promotion
+ * (Ver.3.4.1) needed no derivation, as Kaphwan's did not. The Tokyo Revengers
+ * pair were announced after the handoff; their tokens were DERIVED on
+ * 2026-10-30 (see tokens.css). A roster id with no token still exits 1 here,
+ * which is the intended behaviour.
  */
 const ROSTER: RosterEntry[] = [
   // ── Base roster (Early Access 2025-04-21) ────────────────────────────────
@@ -306,6 +307,24 @@ const ROSTER: RosterEntry[] = [
     // meaning Draken does. "Ken Ryuguji" outranks "Ken" by longest-first, which
     // is what repairs the two records filed under Ken before this row existed.
     aliases: ['Draken'],
+  },
+  // Ver.3.4.1's own patch page (Release Date: November 16, 2026): "New Playable
+  // Character: LAOCORN GAUDEAMUS". The name is SNK's page title (laocorn.php
+  // "LAOCORN"), as for Mikey and Draken; the full name is the patch page's.
+  // First footage 2026-11-19 (the creators' early-access embargo); the patch
+  // page is the date authority, as it was for Kaphwan and the Tokyo Revengers
+  // pair.
+  {
+    id: 'laocorn',
+    name: 'Laocorn',
+    season: 3,
+    released: '2026-11-16',
+    // Measured 2026-12-15 over every raw title since 11-16: "Laocorn" ×214 and
+    // "LAOCORN" ×28 (one name, any case), "LAOCORN GAUDEAMUS" ×1 (a combo
+    // video). Bare "Lao" never names him (only "Kung Lao" and the KOF player
+    // "LAO GUI"). No katakana or hangul spelling appears, and roster.ts would
+    // key one to '' anyway.
+    aliases: ['Laocorn Gaudeamus'],
   },
 ];
 

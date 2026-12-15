@@ -127,15 +127,15 @@ major bump that its own notes place _inside_ Season 2.
 **Nothing folds.** 1.1.3 → 1.1.7 are five separately announced balance updates
 in six weeks; folding on Z would erase all five.
 
-## The roster is 33, plus 2 announced
+## The roster is 34, plus 1 announced
 
 Enumerated from SNK's own character index. Kim Kaphwan joined with Ver.3.2.2 on
-2026-09-18, and the Tokyo Revengers pair, Manjiro "Mikey" Sano and Ken "Draken"
-Ryuguji, with Ver.3.3.2 on 2026-10-19. Laocorn (November 2026) and December's
-unnamed slot are announced on SNK's **press** path — a different feed from the
-game site's news CMS — and are held in `UNRELEASED` (`scripts/expiries.ts`)
-until they ship. Laocorn's accent is already in the design handoff, so his
-promotion is a one-line change.
+2026-09-18; the Tokyo Revengers pair, Manjiro "Mikey" Sano and Ken "Draken"
+Ryuguji, with Ver.3.3.2 on 2026-10-19; and Laocorn (Laocorn Gaudeamus, from the
+1994 film) with Ver.3.4.1 on 2026-11-16. December's unnamed slot is announced on
+SNK's **press** path — a different feed from the game site's news CMS — and is
+held in `UNRELEASED` (`scripts/expiries.ts`) until it ships. Laocorn's accent
+came from the design handoff rather than being derived.
 
 A fighter the handoff predates gets an accent **derived** by the handoff's own
 method (the header of `design/handoff/tokens.css`): the anchor hue sampled from

@@ -64,8 +64,8 @@ import type { Expiry } from '../types/index';
  * snk-corp.co.jp/us/press/2026/city-of-the-wolves-is-destined-for-revenge-in-
  * season-3-…/) names the schedule: Rick Strowd July, Duck King August, Kim
  * Kaphwan September, Laocorn November, with "mystery fighters slated for
- * release in October and December". Rick, Duck, Kaphwan, Mikey and Draken have
- * shipped and are on the roster; the rows below are what is left.
+ * release in October and December". Rick, Duck, Kaphwan, Mikey, Draken and
+ * Laocorn have shipped and are on the roster; the rows below are what is left.
  *
  * Kaphwan shipped on 2026-09-18 (Ver.3.2.2), twelve days before his
  * window-close row would have fired. The manual data:patch-check and
@@ -92,7 +92,9 @@ import type { Expiry } from '../types/index';
  * Andy Bogard onward and has NONE for Kaphwan or Laocorn — so checking only
  * that feed says these two do not exist. They are announced on SNK's corporate
  * PRESS path, which is a different feed. Two first-party sources, and the one
- * the pipeline already polls is the incomplete one.
+ * the pipeline already polls is the incomplete one. (The CMS caught up later:
+ * "KIM KAPHWAN Character Reveal!" is dated 2026-09-13 and "LAOCORN Character
+ * Reveal!" 2026-11-12, months after the press path named them.)
  */
 /** `detect` carries EXTRA residue needles for fighters whose id is not what
  *  uploaders type. The residue gate matches on the id with hyphens as spaces,
@@ -108,14 +110,10 @@ export const UNRELEASED: {
   note?: string;
   detect?: string[];
 }[] = [
-  {
-    id: 'laocorn',
-    releases: '2026-11-30',
-    accent: '#D4AF37',
-    note:
-      'Season 3, announced for NOVEMBER 2026; fires at window close. Playable debut, from the ' +
-      '1994 Fatal Fury film — so uploaders may spell it "Laocorn Gaudeamus".',
-  },
+  // Laocorn shipped with Ver.3.4.1 (patch page: November 16, 2026; first
+  // footage 2026-11-19, when the residue gate named him in report.md) and was
+  // promoted on 2026-12-15; his row is gone. His id-is-the-common-name fixture
+  // lives on in SELFTEST_ROWS below.
   // The October slot (Mikey and Draken, the Tokyo Revengers pair) shipped with
   // Ver.3.3.2 on 2026-10-19 and was promoted on 2026-10-30; their rows are gone.
   // Their `detect` needles live on in SELFTEST_ROWS below, which is where the

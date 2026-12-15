@@ -1,6 +1,6 @@
 {
   "source": "https://www.snk-corp.co.jp/us/games/fatalfury-cotw/characters/",
-  "fetched": "2026-10-30",
+  "fetched": "2026-12-15",
   "files": [
     {
       "id": "rock-howard",
@@ -759,6 +759,29 @@
         "figure": "body 1299×2414 → 337×626 at x2457",
         "bytes": 51962,
         "sha256": "89f838c857d5f907"
+      }
+    },
+    {
+      "id": "laocorn",
+      "page": "https://www.snk-corp.co.jp/us/games/fatalfury-cotw/characters/laocorn.php",
+      "enumeratedTile": "https://www.snk-corp.co.jp/us/games/fatalfury-cotw/characters/img/character_index_laocorn.webp",
+      "portrait": {
+        "source": "https://www.snk-corp.co.jp/us/games/fatalfury-cotw/characters/img/character_main_laocorn.webp",
+        "sourceDimensions": "2155×2500",
+        "dimensions": "512×683",
+        "crop": "bust 941×1255 at 715,21 on #D4AF37",
+        "figure": "head estimated at 56%,5% of body 1347×2414",
+        "bytes": 48268,
+        "sha256": "997b8801786ffdbd"
+      },
+      "splash": {
+        "source": "https://www.snk-corp.co.jp/us/games/fatalfury-cotw/characters/img/character_main_laocorn.webp",
+        "sourceDimensions": "2155×2500",
+        "dimensions": "2880×680",
+        "crop": "full body composed onto the hero's own 2880×680 ratio (2× the 1440×340 box, so object-cover crops nothing at desktop)",
+        "figure": "body 1347×2414 → 349×626 at x2445",
+        "bytes": 43710,
+        "sha256": "10a9a9cd925e275a"
       }
     }
   ]

@@ -526,5 +526,20 @@
       "released": "2026-10-19",
       "full name": "Ken Ryuguji"
     }
+  },
+  {
+    "id": "laocorn",
+    "name": "Laocorn",
+    "imgPortrait": "/img/char/laocorn.webp",
+    "imgSplash": "/img/splash/laocorn.webp",
+    "accent": "#D4AF37",
+    "extra": {
+      "aliases": [
+        "Laocorn Gaudeamus"
+      ],
+      "season": 3,
+      "released": "2026-11-16",
+      "full name": "Laocorn"
+    }
   }
 ]

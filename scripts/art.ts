@@ -91,9 +91,8 @@ const PAGE_SLUG: Record<string, string> = {
   kenshiro: 'kenshiro',
   'rick-strowd': 'rick',
   'duck-king': 'duck',
-  // Announced but unreleased — present so the day they are promoted this file
-  // does not also need editing. SNK has no page for them yet, which this script
-  // reports rather than crashing on.
+  // Listed while they were still announced, so promotion day needed no edit
+  // here. Shipped: Kaphwan (3.2.2), Mikey and Draken (3.3.2), Laocorn (3.4.1).
   'kim-kaphwan': 'kaphwan',
   'manjiro-sano': 'mikey',
   'ken-ryuguji': 'draken',
