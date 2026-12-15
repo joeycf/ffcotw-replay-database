@@ -93,8 +93,9 @@ import type { Expiry } from '../types/index';
  * that feed says these two do not exist. They are announced on SNK's corporate
  * PRESS path, which is a different feed. Two first-party sources, and the one
  * the pipeline already polls is the incomplete one. (The CMS caught up later:
- * "KIM KAPHWAN Character Reveal!" is dated 2026-09-13 and "LAOCORN Character
- * Reveal!" 2026-11-12, months after the press path named them.)
+ * "KIM KAPHWAN Character Reveal!" is dated 2026-09-13, "LAOCORN Character
+ * Reveal!" 2026-11-12 and "REINA Character Reveal!" 2026-12-10, months after
+ * the press path named each of them.)
  */
 /** `detect` carries EXTRA residue needles for fighters whose id is not what
  *  uploaders type. The residue gate matches on the id with hyphens as spaces,
@@ -118,12 +119,38 @@ export const UNRELEASED: {
   // Ver.3.3.2 on 2026-10-19 and was promoted on 2026-10-30; their rows are gone.
   // Their `detect` needles live on in SELFTEST_ROWS below, which is where the
   // nickname-not-id rule is proved.
+  //
+  // ── THE DECEMBER SLOT IS REINA, FROM TEKKEN 8 ───────────────────────────────
+  // This row was 's3-december-mystery' until 2026-12-15, an id no uploader
+  // would ever type, so the residue gate could never have seen her. SNK press
+  // 2026.10.10 ("From TEKKEN, Reina, aka the Purple Lightning, is coming to
+  // FATAL FURY: City of the Wolves!") named her "the previously secret December
+  // character"; press 2026.12.10 ("TEKKEN 8 newcomer Reina … Character trailer
+  // out now!") gave "a December 17, 2026 release date". An EXACT DAY, so the
+  // row fires on it, as the October pair's did. Ver.3.5.3 (Patch Note Release
+  // Date: December 14, 2026) already lists "New Playable Character: REINA":
+  // SNK ships the data in the patch and unlocks the fighter on the release
+  // Thursday. Precedent: 3.3.2 on 10-19, first Mikey/Draken uploads 10-22;
+  // 3.4.1 on 11-16, first Laocorn uploads 11-19.
+  //
+  // Her id is her name, so the gate's own needle ("reina") is the right one and
+  // she needs no `detect`. It is a substring match: a CotW title naming a
+  // "Reinaldo" would trip it too (none does), and so would a pre-release Reina
+  // video long enough to parse (the one CotW-marked so far, Dhb1z2gnfI4 on
+  // 11-27, is a 55 s short). Either costs one dismissed warning.
   {
-    id: 's3-december-mystery',
-    releases: '2026-12-31',
+    id: 'reina',
+    releases: '2026-12-17',
+    // Already in design/handoff/tokens.css: DERIVED in-session on 2026-12-15,
+    // not from the handoff. The action text below says so either way.
+    accent: '#DF90F9',
     note:
-      'Season 3, December slot. Announced, unnamed; fires at window close, and moves to an ' +
-      'exact day if SNK names one, as the October pair did.',
+      'Season 3, the December slot: Reina from TEKKEN 8 (a Bandai Namco collaboration), ' +
+      'available DECEMBER 17, 2026 per SNK press 2026-12-10; her data shipped in Ver.3.5.3 ' +
+      '(2026-12-14). SNK pages her as characters/reina.php, title "REINA", so the id is ' +
+      'the slug. NOT "Mishima": MISHIMA is a published player handle here (2 records), and ' +
+      'the official name carries no surname. NOT "Reyna": it prefixes the featured player ' +
+      'Reynald. Mine her aliases from titles once footage exists.',
   },
 ];
 
@@ -190,17 +217,22 @@ export function dueExpiries(asOf: string = today()): Expiry[] {
         date: u.releases,
         action:
           `${u.id} should now be playable. If it is: confirm the name and spelling on ` +
-          `snk-corp.co.jp/us/games/fatalfury-cotw/characters/, add --char-${u.id} to ` +
-          `design/handoff/tokens.css (${
+          `snk-corp.co.jp/us/games/fatalfury-cotw/characters/, ${
+            // `accent` means the token was written while the fighter was still
+            // announced — by the handoff (Kaphwan, Laocorn) or DERIVED in-session
+            // (Reina) — so it is checked, never derived a second time.
             u.accent
-              ? `the handoff already derived ${u.accent}`
-              : 'derive it by the handoff\'s method from the vendor\'s official art — anchor ' +
-                'hue sampled from the character\'s key art, never guessed; the roster\'s tone ' +
-                'band (S .6–1, L .55–.78); Δhue ≥ 8–12° against every roster neighbour, else ' +
-                'split by ΔL ≥ .12 or chroma, documented; AA ≥ 4.5:1 on --color-surface — ' +
-                'present 3–4 candidates with the anchor evidence, the user picks, record the ' +
-                'derivation in tokens.css marked DERIVED (a design session may replace it)'
-          }), add the same hex to accents in app/app.config.ts, add the fighter to ` +
+              ? `check that design/handoff/tokens.css still carries --char-${u.id}: ` +
+                `${u.accent} (it went in while the fighter was announced; the comment beside ` +
+                `it says whether the handoff chose it or it was DERIVED in-session)`
+              : `add --char-${u.id} to design/handoff/tokens.css (derive it by the ` +
+                "handoff's method from the vendor's official art — anchor hue sampled from " +
+                "the character's key art, never guessed; the roster's tone band (S .6–1, " +
+                'L .55–.78); Δhue ≥ 8–12° against every roster neighbour, else split by ' +
+                'ΔL ≥ .12 or chroma, documented; AA ≥ 4.5:1 on --color-surface — present 3–4 ' +
+                'candidates with the anchor evidence, the user picks, record the derivation ' +
+                'in tokens.css marked DERIVED (a design session may replace it))'
+          }, add the same hex to accents in app/app.config.ts, add the fighter to ` +
           `ROSTER in scripts/characters.ts with the aliases its uploaders actually use (mined ` +
           `from titles, never guessed), drop this entry from UNRELEASED, map SNK's page slug in ` +
           `SLUG_TO_ID (scripts/roster-check.ts) and PAGE_SLUG (scripts/art.ts), then run ` +

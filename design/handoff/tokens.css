@@ -57,10 +57,10 @@
   --color-loss: #FF8AB3;              /* L marker — softened danger pink; never reads as the red secondary · 8.3:1 */
   --color-focus: #FFE680;             /* focus ring pale yellow · 14.6:1 */
 
-  /* 34 fighters (17 launch + Season 1 · 2 · 3: the 32 announced by
+  /* 35 fighters (17 launch + Season 1 · 2 · 3: the 32 announced by
      2026-09-03, plus the October pair revealed 2026-09-09 and DERIVED
-     2026-10-30; S3's December slot is unrevealed and NOT tokenized — add on
-     reveal) · one accent each · all ≥4.5:1 on --color-surface.
+     2026-10-30, and S3's December slot, Reina, revealed 2026-10-10 and
+     DERIVED 2026-12-15) · one accent each · all ≥4.5:1 on --color-surface.
      Method (same as Tōkon; use for future DLC):
      1 anchor on the canonical costume/VFX hue · 2 snap chroma+lightness to
      the roster's tone band (S .6–1, L .55–.78) · 3 enforce Δ8–12° of hue vs
@@ -115,5 +115,12 @@
      black Toman uniform, so the pair splits the gold family by LIGHTNESS. */
   --char-manjiro-sano: #F0E2B8;       /* DERIVED · pale-blond hair highlight #E9DDBE, S lifted .49→.65 off the steel/lilac whites; L .83 above band like andy — split by ΔL .27 from primary/ken-ryuguji, .31 from laocorn · 14.1:1 */
   --char-ken-ryuguji: #E4DC3B;        /* DERIVED · Toman embroidery gold, as sampled (3.8% of torso) — dH 9 from primary, 11 from laocorn, 16 marco, 17 tizoc, 23 vox · 12.7:1 */
-  /* --char-<s3-dec>: pending reveal. */
+  /* Reina (TEKKEN 8 guest; data in Ver.3.5.3, unlocks 2026-12-17) arrived
+     after this handoff. DERIVED 2026-12-15 in-session by the method above
+     from SNK's character_otherimg_reina.webp, her "Purple Lightning": the
+     violet-white bolt cores in its battle shot, cluster means #FFE6FE H302,
+     #F5D8FF H285, #DFC0F5 H275 (rect 1570,505–1840,625). Picked by the user
+     from four candidates. A Claude Design session may replace it. She is
+     still UNRELEASED, so app.config.ts accents does not carry it yet. */
+  --char-reina: #DF90F9;              /* DERIVED · Purple Lightning orchid: anchored on the H285 core, snapped S 1→.90, L .92→.77 — HSL(285.1,.90,.77) / OKLCH(0.771 0.166 317.4); nearest gato dH 14.8 (ΔE_OK .042), mr-big dH 5.6 split by ΔL .13, nightmare-geese dH 8.2 · 8.2:1 */
 }

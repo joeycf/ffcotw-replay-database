@@ -94,15 +94,16 @@ interface RosterEntry {
 }
 
 /**
- * Thirty-four released fighters. One more is announced and NOT here — it lives
- * in UNRELEASED in expiries.ts and arrives on release day: December's unnamed
- * slot.
+ * Thirty-four released fighters. One more is announced and NOT here — she lives
+ * in UNRELEASED in expiries.ts and arrives on release day: Reina, the TEKKEN 8
+ * guest (December 17, 2026).
  *
  * Laocorn's accent was already in the design handoff, so his promotion
  * (Ver.3.4.1) needed no derivation, as Kaphwan's did not. The Tokyo Revengers
  * pair were announced after the handoff; their tokens were DERIVED on
- * 2026-10-30 (see tokens.css). A roster id with no token still exits 1 here,
- * which is the intended behaviour.
+ * 2026-10-30 (see tokens.css), and Reina's was DERIVED on 2026-12-15, ahead of
+ * her release. A roster id with no token still exits 1 here, which is the
+ * intended behaviour.
  */
 const ROSTER: RosterEntry[] = [
   // ── Base roster (Early Access 2025-04-21) ────────────────────────────────

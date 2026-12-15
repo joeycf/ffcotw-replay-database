@@ -50,7 +50,9 @@ import type { GameConfig } from '@engine/types';
  * UNRELEASED (scripts/expiries.ts) with their handoff tokens already written,
  * and were promoted when they shipped. Mikey and Draken (Ver.3.3.2, 2026-10-19)
  * were announced after the handoff, so their two accents are DERIVED in-session
- * by the handoff's own method — see tokens.css.
+ * by the handoff's own method — see tokens.css. So is Reina's (--char-reina,
+ * 2026-12-15), which is deliberately ABSENT here: she is announced but not yet
+ * playable (December 17, 2026) and waits in UNRELEASED until she ships.
  */
 export default defineAppConfig({
   game: {
@@ -240,11 +242,12 @@ export default defineAppConfig({
     // one every release so a gap gets PROMOTED to a real link the release after
     // they add it, instead of rotting as a hub fallback forever.
     //
-    // laocorn's null went in before he shipped, so his band could not emit a
-    // dead link on promotion day; kim-kaphwan's and the Tokyo Revengers pair's
-    // got there the same way. The live verifier is dark (a 429 challenge), so a
-    // null leaves only on a browser hand check recorded in the engine's
-    // scripts/comboforge-verified.json.
+    // reina is listed although she is not on our roster yet: the day the
+    // UNRELEASED gate promotes her, the null is already here and her band cannot
+    // ship a dead link on day one. laocorn's, kim-kaphwan's and the Tokyo
+    // Revengers pair's nulls got there the same way. The live verifier is dark
+    // (a 429 challenge), so a null leaves only on a browser hand check recorded
+    // in the engine's scripts/comboforge-verified.json.
     comboforge: {
       gameId: 'ffcotw',
       characters: {
@@ -256,6 +259,7 @@ export default defineAppConfig({
         'manjiro-sano': null,
         'ken-ryuguji': null,
         laocorn: null,
+        reina: null,
       },
     },
   } satisfies GameConfig,

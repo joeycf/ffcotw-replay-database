@@ -93,10 +93,12 @@ const PAGE_SLUG: Record<string, string> = {
   'duck-king': 'duck',
   // Listed while they were still announced, so promotion day needed no edit
   // here. Shipped: Kaphwan (3.2.2), Mikey and Draken (3.3.2), Laocorn (3.4.1).
+  // Still announced: Reina (unlocks 2026-12-17; SNK already pages her).
   'kim-kaphwan': 'kaphwan',
   'manjiro-sano': 'mikey',
   'ken-ryuguji': 'draken',
   laocorn: 'laocorn',
+  reina: 'reina',
 };
 
 const get = async (url: string): Promise<Response> => {

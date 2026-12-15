@@ -94,7 +94,7 @@ const SLUG_TO_ID: Record<string, string> = {
   kaphwan: 'kim-kaphwan',
   mikey: 'manjiro-sano',
   draken: 'ken-ryuguji',
-  // Identity: preecha, tizoc, gato, hokutomaru, ken, chun-li, kenshiro, laocorn.
+  // Identity: preecha, tizoc, gato, hokutomaru, ken, chun-li, kenshiro, laocorn, reina.
 };
 
 type State = 'CURRENT' | 'DRIFT' | 'UNVERIFIED' | 'UNREADABLE';
