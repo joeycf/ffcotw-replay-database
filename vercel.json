@@ -5,6 +5,11 @@
       "source": "/",
       "destination": "/ffcotw",
       "permanent": false
+    },
+    {
+      "source": "/ffcotw/players/el-maza",
+      "destination": "/ffcotw/players/elmaza",
+      "permanent": true
     }
   ]
 }
