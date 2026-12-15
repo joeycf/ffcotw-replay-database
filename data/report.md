@@ -6,7 +6,7 @@
   laocorn should now be playable. If it is: confirm the name and spelling on snk-corp.co.jp/us/games/fatalfury-cotw/characters/, add --char-laocorn to design/handoff/tokens.css (the handoff already derived #D4AF37), add the same hex to accents in app/app.config.ts, add the fighter to ROSTER in scripts/characters.ts with the aliases its uploaders actually use (mined from titles, never guessed), drop this entry from UNRELEASED, map SNK's page slug in SLUG_TO_ID (scripts/roster-check.ts) and PAGE_SLUG (scripts/art.ts), then run `npm run data:characters`, `npm run data:art` (eyeball the bust crop; a novel pose needs a BUST_HEAD row) and `npm run data:og`, and fix the prose that counts the roster (README, characters.ts, app.config.ts). Also add a comboforge null for it in app/app.config.ts until `npm run verify:comboforge` says they carry it. If it has NOT shipped, re-date this row to the new window — do not delete it.
 
 - **patch-table** (stale-patch-table, due 2026-10-19)
-  The newest patch in scripts/patches.ts is 3.3.2, 55 days old (threshold 40). Run `npm run data:patch-check` against SNK's own news CMS — not the Steam feed, which stopped carrying version posts at Ver 1.1.7. If a patch shipped and is not in the table, every replay since is filed under the previous token: it renders, it filters, and it is wrong. If genuinely nothing shipped, that is fine — this warning costs one command.
+  The newest patch in scripts/patches.ts is 3.3.2, 57 days old (threshold 40). Run `npm run data:patch-check` against SNK's own news CMS — not the Steam feed, which stopped carrying version posts at Ver 1.1.7. If a patch shipped and is not in the table, every replay since is filed under the previous token: it renders, it filters, and it is wrong. If genuinely nothing shipped, that is fine — this warning costs one command.
 
 
 ## ⚠ AN UNRELEASED FIGHTER MAY HAVE SHIPPED
@@ -15,23 +15,23 @@
 
 # CotW pipeline report
 
-- **5309** published records · **2305** players · **33** fighters
-- **696** pending review item(s) — absent from the site, never guessed
+- **5320** published records · **2305** players · **33** fighters
+- **704** pending review item(s) — absent from the site, never guessed
 - **0** duplicate id(s) resolved by intake precedence
 
 ## Per intake
 
 | intake | raw uploads | CotW-marked | parsed | published |
 | --- | ---: | ---: | ---: | ---: |
-| fatalFuryReplays | 6918 | 1589 | 1510 | 1510 |
-| wolfFgc | 2072 | 1416 | 1313 | 1313 |
-| svcHighlights | 782 | 729 | 692 | 692 |
-| ffCotwReplays | 811 | 810 | 677 | 677 |
-| bestOfSnk | 609 | 311 | 288 | 288 |
+| fatalFuryReplays | 6924 | 1594 | 1515 | 1515 |
+| wolfFgc | 2077 | 1421 | 1316 | 1316 |
+| svcHighlights | 783 | 730 | 693 | 693 |
+| ffCotwReplays | 812 | 811 | 678 | 678 |
+| bestOfSnk | 610 | 311 | 288 | 288 |
 | cotwReplays | 201 | 201 | 165 | 165 |
-| nomiiAegis | 459 | 422 | 170 | 170 |
-| bestOfFgc | 1532 | 368 | 343 | 343 |
-| dildilFatalFury | 2901 | 2145 | 23 | 23 |
+| nomiiAegis | 463 | 425 | 171 | 171 |
+| bestOfFgc | 1533 | 368 | 343 | 343 |
+| dildilFatalFury | 2936 | 2180 | 23 | 23 |
 | evoEvents | 2844 | 103 | 0 | 0 |
 | replayTheater | — | — | — | 128 |
 
@@ -58,12 +58,12 @@
 
 ## Misses
 
-- `no-marker` — 11035
-- `vs-count` — 823
-- `no-char` — 695
-- `no-vs` — 575
-- `no-handle` — 519
-- `too-short` — 270
+- `no-marker` — 11039
+- `vs-count` — 849
+- `no-char` — 703
+- `no-vs` — 577
+- `no-handle` — 521
+- `too-short` — 271
 - `before-floor` — 30
 - `slot-ambiguous` — 1
 
@@ -107,13 +107,13 @@ line with its literal text, instead of vanishing into a silently shorter side.
 - 7× `Rankeada DildilfatalFury`
 - 7× `Dream DildilfatalFury Correia`
 - 7× `DildilFatalFury Klebin`
+- 6× `Kaphwan`
 - 6× `FT DildilfatalFury MarcosAssis`
 - 6× `Treining Hayperdefense Justdefense counter hit zero frame especial move Ge`
 - 6× `Mirro Dream DildilFatalFury Assis`
 - 6× `HAYPERDEFENSE JUSTDEFENSE zero FRAME NO especial Move Haoshoukukem do Mr Kara`
-- 6× `TREINING`
-- … 1422 more
+- … 1451 more
 
-> Replay Theater: 142 dumped, 142 already known here, 0 candidates, 0 rebuilt, 128 carried (add-only), 128 total.
+> Replay Theater: 145 dumped, 145 already known here, 0 candidates, 0 rebuilt, 128 carried (add-only), 128 total.
 
-_Generated 2026-12-13T23:52:34.462Z_
+_Generated 2026-12-15T05:15:15.205Z_
