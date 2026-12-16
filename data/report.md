@@ -1,6 +1,6 @@
 # CotW pipeline report
 
-- **5520** published records · **2358** players · **34** fighters
+- **5521** published records · **2358** players · **34** fighters
 - **691** pending review item(s) — absent from the site, never guessed
 - **0** duplicate id(s) resolved by intake precedence
 
@@ -9,14 +9,14 @@
 | intake | raw uploads | CotW-marked | parsed | published |
 | --- | ---: | ---: | ---: | ---: |
 | fatalFuryReplays | 6929 | 1599 | 1591 | 1591 |
-| wolfFgc | 2081 | 1425 | 1387 | 1387 |
+| wolfFgc | 2082 | 1426 | 1388 | 1388 |
 | svcHighlights | 784 | 731 | 701 | 701 |
 | ffCotwReplays | 813 | 812 | 692 | 692 |
 | bestOfSnk | 611 | 312 | 295 | 295 |
 | cotwReplays | 203 | 203 | 176 | 176 |
-| nomiiAegis | 465 | 426 | 180 | 180 |
+| nomiiAegis | 466 | 427 | 180 | 180 |
 | bestOfFgc | 1534 | 368 | 347 | 347 |
-| dildilFatalFury | 2945 | 2189 | 23 | 23 |
+| dildilFatalFury | 2947 | 2191 | 23 | 23 |
 | evoEvents | 2844 | 103 | 0 | 0 |
 | replayTheater | — | — | — | 128 |
 
@@ -44,9 +44,9 @@
 ## Misses
 
 - `no-marker` — 11041
-- `vs-count` — 849
+- `vs-count` — 850
 - `no-char` — 690
-- `no-vs` — 586
+- `no-vs` — 588
 - `no-handle` — 348
 - `too-short` — 272
 - `before-floor` — 30
@@ -97,8 +97,8 @@ line with its literal text, instead of vanishing into a silently shorter side.
 - 6× `Treining Hayperdefense Justdefense counter hit zero frame especial move Ge`
 - 6× `Mirro Dream DildilFatalFury Assis`
 - 6× `HAYPERDEFENSE JUSTDEFENSE zero FRAME NO especial Move Haoshoukukem do Mr Kara`
-- … 1284 more
+- … 1287 more
 
 > Replay Theater: 146 dumped, 146 already known here, 0 candidates, 0 rebuilt, 128 carried (add-only), 128 total.
 
-_Generated 2026-12-16T02:41:05.816Z_
+_Generated 2026-12-16T03:47:32.258Z_
