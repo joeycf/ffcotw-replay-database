@@ -28,6 +28,10 @@
     "handle": "201GeN"
   },
   {
+    "id": "201juliantla",
+    "handle": "201juliantla"
+  },
+  {
     "id": "2xkmi3rda",
     "handle": "2XKMI3RDA"
   },
@@ -210,6 +214,10 @@
   {
     "id": "agustin",
     "handle": "Agustin"
+  },
+  {
+    "id": "aiai",
+    "handle": "Aiai"
   },
   {
     "id": "aiolia",
@@ -728,6 +736,10 @@
     "handle": "Bako"
   },
   {
+    "id": "barbarxii",
+    "handle": "BARBARXII"
+  },
+  {
     "id": "barzorx",
     "handle": "Barzorx"
   },
@@ -755,6 +767,10 @@
   {
     "id": "basicinstinct",
     "handle": "️ BASICINSTINCT"
+  },
+  {
+    "id": "battledisco",
+    "handle": "BATTLEDISCO"
   },
   {
     "id": "bayken",
@@ -809,12 +825,16 @@
     "handle": "BESTFRIEN"
   },
   {
+    "id": "betadr",
+    "handle": "BETADR"
+  },
+  {
     "id": "betadrchaz",
     "handle": "BETADRCHAZ"
   },
   {
     "id": "betowest",
-    "handle": "Betowest"
+    "handle": "betowest"
   },
   {
     "id": "bhyacks",
@@ -1061,7 +1081,7 @@
   },
   {
     "id": "boroshin",
-    "handle": "BOROSHIN"
+    "handle": "Boroshin"
   },
   {
     "id": "boross",
@@ -1172,6 +1192,10 @@
     "handle": "BUFFKAIN"
   },
   {
+    "id": "bufon",
+    "handle": "BUFON"
+  },
+  {
     "id": "bun",
     "handle": "BUN"
   },
@@ -1218,6 +1242,10 @@
   {
     "id": "caio",
     "handle": "CAIO"
+  },
+  {
+    "id": "caio-np20",
+    "handle": "CAIO NP20"
   },
   {
     "id": "caiocfs",
@@ -1856,6 +1884,10 @@
     "handle": "DARK KING"
   },
   {
+    "id": "dark-prince",
+    "handle": "DARK PRINCE"
+  },
+  {
     "id": "dark-ray",
     "handle": "DARK RAY"
   },
@@ -1939,6 +1971,10 @@
     "handle": "DATA FGC"
   },
   {
+    "id": "datafgc",
+    "handle": "DATAFGC"
+  },
+  {
     "id": "datezi",
     "handle": "Datezi"
   },
@@ -2017,6 +2053,10 @@
   {
     "id": "denki",
     "handle": "Denki"
+  },
+  {
+    "id": "der-bear",
+    "handle": "DER BEAR"
   },
   {
     "id": "derbas",
@@ -2139,6 +2179,10 @@
     "handle": "DIMITRI"
   },
   {
+    "id": "dimwit",
+    "handle": "DIMWIT"
+  },
+  {
     "id": "dinotail",
     "handle": "Dinotail"
   },
@@ -2157,6 +2201,10 @@
   {
     "id": "dizziness",
     "handle": "DIZZINESS"
+  },
+  {
+    "id": "dizzy",
+    "handle": "Dizzy"
   },
   {
     "id": "djaman",
@@ -2259,6 +2307,10 @@
     "handle": "DRAGON LEGEND"
   },
   {
+    "id": "dragonlegend",
+    "handle": "DragonLegend"
+  },
+  {
     "id": "dranzermx",
     "handle": "Dranzermx"
   },
@@ -2297,6 +2349,10 @@
   {
     "id": "duck",
     "handle": "Duck"
+  },
+  {
+    "id": "duck-king",
+    "handle": "DUCK KING"
   },
   {
     "id": "duke-silver",
@@ -2357,6 +2413,10 @@
   {
     "id": "eduardomtz28",
     "handle": "EDUARDOMTZ28"
+  },
+  {
+    "id": "edwiniory",
+    "handle": "Edwiniory"
   },
   {
     "id": "edwiniory123",
@@ -2456,7 +2516,66 @@
   },
   {
     "id": "elmaza",
-    "handle": "Elmaza"
+    "handle": "Elmaza",
+    "featured": true,
+    "extra": {
+      "titles": [
+        {
+          "event": "S Factor X3",
+          "place": 2,
+          "date": "2026-07-26",
+          "url": "https://liquipedia.net/fighters/S_Factor/13/CotW"
+        },
+        {
+          "event": "CHAIN SHIFT 2026",
+          "place": 1,
+          "date": "2026-06-26",
+          "url": "https://liquipedia.net/fighters/Chain_Shift/2026/CotW"
+        },
+        {
+          "event": "Fight For Glory 2026",
+          "place": 1,
+          "date": "2026-05-26",
+          "url": "https://liquipedia.net/fighters/Fight_For_Glory/2026/CotW"
+        },
+        {
+          "event": "DreamHack Atlanta 2026",
+          "place": 2,
+          "date": "2026-05-26",
+          "url": "https://liquipedia.net/fighters/DreamHack/2026/Atlanta/CotW"
+        },
+        {
+          "event": "LVL UP EXPO 2026",
+          "place": 1,
+          "date": "2026-04-26",
+          "url": "https://liquipedia.net/fighters/LVL_UP_EXPO/2026/CotW"
+        },
+        {
+          "event": "Vegas Climax VI",
+          "place": 1,
+          "date": "2026-04-26",
+          "url": "https://liquipedia.net/fighters/Vegas_Climax/2026/CotW"
+        },
+        {
+          "event": "GEMA LIVE",
+          "place": 2,
+          "date": "2026-03-26",
+          "url": "https://liquipedia.net/fighters/GEMA_LIVE/2026/CotW"
+        },
+        {
+          "event": "Astral Finish 2025",
+          "place": 2,
+          "date": "2025-11-25",
+          "url": "https://liquipedia.net/fighters/Astral_Finish/2025/CotW"
+        },
+        {
+          "event": "S Factor 12",
+          "place": 1,
+          "date": "2025-07-25",
+          "url": "https://liquipedia.net/fighters/S_Factor/12/CotW"
+        }
+      ]
+    }
   },
   {
     "id": "elotes",
@@ -2624,7 +2743,7 @@
   },
   {
     "id": "fairnm7",
-    "handle": "FAIRNM7"
+    "handle": "Fairnm7"
   },
   {
     "id": "fallenminato",
@@ -2661,6 +2780,10 @@
   {
     "id": "fatherofsigva",
     "handle": "FATHEROFSIGVA ️"
+  },
+  {
+    "id": "fathers",
+    "handle": "FATHERS"
   },
   {
     "id": "fathersigvald",
@@ -2750,6 +2873,10 @@
   {
     "id": "ferintti",
     "handle": "FERINTTI"
+  },
+  {
+    "id": "fernadez",
+    "handle": "FERNADEZ"
   },
   {
     "id": "fernandez",
@@ -2973,6 +3100,10 @@
     "handle": "Galland"
   },
   {
+    "id": "gallo-dtj",
+    "handle": "GALLO DTJ"
+  },
+  {
     "id": "game-bashi",
     "handle": "GAME BASHI"
   },
@@ -3053,12 +3184,24 @@
     "handle": "GEARBOX"
   },
   {
+    "id": "geeeeeeese",
+    "handle": "GEEEEEEESE"
+  },
+  {
+    "id": "geeeeeese",
+    "handle": "GEEEEEESE"
+  },
+  {
     "id": "geek-mask",
     "handle": "GEEK MASK"
   },
   {
     "id": "geekmask",
     "handle": "GEEKMASK"
+  },
+  {
+    "id": "geesesama",
+    "handle": "GEESESAMA"
   },
   {
     "id": "geesesamaaaa",
@@ -3107,6 +3250,10 @@
   {
     "id": "geoneosoul",
     "handle": "GEONEOSOUL"
+  },
+  {
+    "id": "german",
+    "handle": "GERMAN"
   },
   {
     "id": "germanwerleck",
@@ -3186,7 +3333,7 @@
   },
   {
     "id": "gish",
-    "handle": "GISH"
+    "handle": "Gish"
   },
   {
     "id": "gishi222",
@@ -3444,6 +3591,10 @@
     "handle": "HAITANI"
   },
   {
+    "id": "hajimenojujuu",
+    "handle": "HajimeNoJujuu"
+  },
+  {
     "id": "hakaana",
     "handle": "HAKAANA"
   },
@@ -3525,7 +3676,7 @@
   },
   {
     "id": "haseo",
-    "handle": "HASEO"
+    "handle": "Haseo"
   },
   {
     "id": "hasina",
@@ -4199,6 +4350,10 @@
     "handle": "ITDDY"
   },
   {
+    "id": "itorka",
+    "handle": "ITORKA"
+  },
+  {
     "id": "itsmebums",
     "handle": "ITSMEBUMS ️"
   },
@@ -4462,6 +4617,10 @@
     "handle": "Joseki"
   },
   {
+    "id": "joseph",
+    "handle": "JOSEPH"
+  },
+  {
     "id": "josluba186",
     "handle": "Josluba186"
   },
@@ -4631,6 +4790,10 @@
   {
     "id": "kaleidoheart",
     "handle": "KALEIDOHEART"
+  },
+  {
+    "id": "kaljr",
+    "handle": "KalJr"
   },
   {
     "id": "kaluarclon",
@@ -5023,7 +5186,7 @@
   },
   {
     "id": "koji-kog",
-    "handle": "Koji KOG"
+    "handle": "Koji Kog"
   },
   {
     "id": "kojikog",
@@ -5077,6 +5240,10 @@
   {
     "id": "koopa-dtj",
     "handle": "KOOPA DTJ"
+  },
+  {
+    "id": "koopadtj",
+    "handle": "KOOPADTJ"
   },
   {
     "id": "koorishiro",
@@ -5244,6 +5411,10 @@
   {
     "id": "kyoice",
     "handle": "Kyoice"
+  },
+  {
+    "id": "kyosan",
+    "handle": "KYOSAN"
   },
   {
     "id": "lacid",
@@ -5482,6 +5653,10 @@
     "handle": "LOAASPROS"
   },
   {
+    "id": "loagen",
+    "handle": "LOAGEN"
+  },
+  {
     "id": "loagolix",
     "handle": "LOAGOLIX"
   },
@@ -5589,6 +5764,10 @@
     "handle": "Lucha"
   },
   {
+    "id": "lucho",
+    "handle": "LUCHO"
+  },
+  {
     "id": "lucho-gonzalez",
     "handle": "LUCHO GONZALEZ"
   },
@@ -5603,6 +5782,10 @@
   {
     "id": "luchs",
     "handle": "Luchs"
+  },
+  {
+    "id": "lucianosan",
+    "handle": "LUCIANOSAN"
   },
   {
     "id": "lucid",
@@ -5651,6 +5834,10 @@
   {
     "id": "lutang",
     "handle": "LUTANG"
+  },
+  {
+    "id": "luucar",
+    "handle": "LUUCAR"
   },
   {
     "id": "lvianna",
@@ -6223,6 +6410,10 @@
     "handle": "MOROZIN"
   },
   {
+    "id": "mosotrux",
+    "handle": "MOSOTRUX"
+  },
+  {
     "id": "moster-big",
     "handle": "MOSTER BIG"
   },
@@ -6463,6 +6654,10 @@
     "handle": "NARIKO ️"
   },
   {
+    "id": "narou",
+    "handle": "Narou"
+  },
+  {
     "id": "naruo",
     "handle": "NARUO"
   },
@@ -6497,6 +6692,10 @@
   {
     "id": "nbace",
     "handle": "NBACE"
+  },
+  {
+    "id": "nbtwitch",
+    "handle": "NBTWITCH"
   },
   {
     "id": "ne0",
@@ -6657,6 +6856,18 @@
   {
     "id": "nikke",
     "handle": "NIKKE"
+  },
+  {
+    "id": "niko",
+    "handle": "NIKO"
+  },
+  {
+    "id": "nikohagu",
+    "handle": "NIKOHAGU"
+  },
+  {
+    "id": "nikonegima",
+    "handle": "NikoNegima"
   },
   {
     "id": "nimaysu",
@@ -6856,7 +7067,7 @@
   },
   {
     "id": "ondl3",
-    "handle": "ONDL3"
+    "handle": "ondl3"
   },
   {
     "id": "onion",
@@ -6925,6 +7136,10 @@
   {
     "id": "oten",
     "handle": "Oten"
+  },
+  {
+    "id": "otendk",
+    "handle": "OTENDK"
   },
   {
     "id": "oturuko",
@@ -7049,7 +7264,7 @@
   },
   {
     "id": "pdpdr",
-    "handle": "PDPDR"
+    "handle": "Pdpdr"
   },
   {
     "id": "pedrito",
@@ -7128,6 +7343,10 @@
     "handle": "Pery"
   },
   {
+    "id": "peter",
+    "handle": "Peter"
+  },
+  {
     "id": "peterchen",
     "handle": "Peterchen"
   },
@@ -7141,7 +7360,7 @@
   },
   {
     "id": "phanpy-bogard",
-    "handle": "PHANPY BOGARD"
+    "handle": "Phanpy Bogard"
   },
   {
     "id": "phanpybogard",
@@ -7181,6 +7400,10 @@
   {
     "id": "piensa-mcfly",
     "handle": "PIENSA MCFLY"
+  },
+  {
+    "id": "pinkvenom",
+    "handle": "PinkVenom"
   },
   {
     "id": "pinyan",
@@ -7338,6 +7561,10 @@
     "handle": "PRODIGIO"
   },
   {
+    "id": "profe",
+    "handle": "Profe"
+  },
+  {
     "id": "pronome-neutro",
     "handle": "PRONOME NEUTRO"
   },
@@ -7348,6 +7575,10 @@
   {
     "id": "prophet",
     "handle": "️ PROPHET"
+  },
+  {
+    "id": "prz-dantoki",
+    "handle": "PRZ DANTOKI"
   },
   {
     "id": "psicrogelio",
@@ -7372,6 +7603,10 @@
   {
     "id": "psyshaggy",
     "handle": "PSYSHAGGY"
+  },
+  {
+    "id": "ptshinigami",
+    "handle": "PTSHINIGAMI"
   },
   {
     "id": "pugera",
@@ -7587,7 +7822,7 @@
   },
   {
     "id": "revblow",
-    "handle": "REVBLOW"
+    "handle": "Revblow"
   },
   {
     "id": "revblowrevblo",
@@ -7698,6 +7933,10 @@
   {
     "id": "rivai",
     "handle": "Rivai"
+  },
+  {
+    "id": "rivensnow",
+    "handle": "RivenSnow"
   },
   {
     "id": "rk0726",
@@ -7955,6 +8194,10 @@
     "handle": "SamsonK"
   },
   {
+    "id": "samuca",
+    "handle": "SAMUCA"
+  },
+  {
     "id": "samuca-crazy",
     "handle": "SAMUCA CRAZY"
   },
@@ -8003,6 +8246,10 @@
     "handle": "Sc00bY"
   },
   {
+    "id": "sc0oby",
+    "handle": "SC0OBY"
+  },
+  {
     "id": "scar",
     "handle": "Scar"
   },
@@ -8024,7 +8271,7 @@
   },
   {
     "id": "scooby",
-    "handle": "SCOOBY"
+    "handle": "ScOObY"
   },
   {
     "id": "score",
@@ -8183,6 +8430,10 @@
   {
     "id": "sfvmagicplus",
     "handle": "SFVMAGICPLUS"
+  },
+  {
+    "id": "shadonraiser",
+    "handle": "SHADONRAISER"
   },
   {
     "id": "shadow-x",
@@ -8345,6 +8596,10 @@
   {
     "id": "simon",
     "handle": "SIMON"
+  },
+  {
+    "id": "simotuki",
+    "handle": "Simotuki"
   },
   {
     "id": "sitone",
@@ -8668,6 +8923,10 @@
   {
     "id": "sudochu",
     "handle": "SUDOCHU"
+  },
+  {
+    "id": "suidou",
+    "handle": "SUIDOU"
   },
   {
     "id": "suihei",
@@ -9198,6 +9457,10 @@
     "handle": "TRG BRUNO KOF"
   },
   {
+    "id": "trindade",
+    "handle": "TRINDADE"
+  },
+  {
     "id": "tristero",
     "handle": "Tristero"
   },
@@ -9236,6 +9499,10 @@
   {
     "id": "tv-teiga",
     "handle": "TV TEIGA"
+  },
+  {
+    "id": "twitch",
+    "handle": "Twitch"
   },
   {
     "id": "twoholestraw",
@@ -9563,7 +9830,7 @@
   },
   {
     "id": "whip",
-    "handle": "WHIP"
+    "handle": "Whip"
   },
   {
     "id": "whisp",
@@ -10040,6 +10307,10 @@
   {
     "id": "zato",
     "handle": "ZATO"
+  },
+  {
+    "id": "zeau",
+    "handle": "ZEAU"
   },
   {
     "id": "zeerf",

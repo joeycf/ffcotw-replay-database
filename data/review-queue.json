@@ -1,35 +1,11 @@
 [
   {
-    "id": "irKByU3CyY8",
-    "kind": "character-completion",
-    "channel": "fatalFuryReplays",
-    "title": "FF COTW ▰ FERNO (#1 Ranked Laocorn) vs 333 (#6 Ranked Preecha) ▰ High Level Gameplay",
-    "publishedAt": "2026-11-24T18:00:26Z",
-    "durationSec": 512
-  },
-  {
-    "id": "bAzrlKzEZu8",
-    "kind": "character-completion",
-    "channel": "fatalFuryReplays",
-    "title": "FF COTW ▰ FERNO (Laocorn) vs ANTONIO FURBY (Laocorn) ▰ Laocorn DLC Day 1",
-    "publishedAt": "2026-11-19T11:52:14Z",
-    "durationSec": 773
-  },
-  {
     "id": "EFFbsSVV-ko",
     "kind": "slot-ambiguous",
     "channel": "fatalFuryReplays",
     "title": "FF:CotW 🔥 GGGGGG (Rock) vs AIGOO (Vox Reaper) & OPANTS (Kain) 🔥 FATAL FURY CotW OPEN BETA GAMEPLAY",
     "publishedAt": "2025-02-21T15:54:32Z",
     "durationSec": 481
-  },
-  {
-    "id": "v8eKNxaSch8",
-    "kind": "character-completion",
-    "channel": "svcHighlights",
-    "title": "FF:CotW 🌟 FERNO (Laocorn) vs PAOLO (Kim)🌟Replay Match - FATAL FURY: City of the Wolves!",
-    "publishedAt": "2026-11-26T15:48:50Z",
-    "durationSec": 576
   },
   {
     "id": "F0ApUr9aoIo",
@@ -46,70 +22,6 @@
     "title": "FF:CotW 🌟 PANPINA (Kim) vs MUSUBI (Kim)🌟Replay Match - FATAL FURY: City of the Wolves!",
     "publishedAt": "2026-09-30T15:49:15Z",
     "durationSec": 549
-  },
-  {
-    "id": "5d8ZU8GSerE",
-    "kind": "character-completion",
-    "channel": "ffCotwReplays",
-    "title": "Fatal Fury COTW StoneDoulos Laocorn VS Didimokof Kim High Level Gameplay",
-    "publishedAt": "2026-12-11T15:00:15Z",
-    "durationSec": 484
-  },
-  {
-    "id": "U7LW2bORkes",
-    "kind": "character-completion",
-    "channel": "ffCotwReplays",
-    "title": "Fatal Fury COTW Narou Laocorn VS Suidou Kruaser High Level Gameplay",
-    "publishedAt": "2026-12-04T15:00:20Z",
-    "durationSec": 477
-  },
-  {
-    "id": "rAkxe3RBPEs",
-    "kind": "character-completion",
-    "channel": "ffCotwReplays",
-    "title": "Fatal Fury COTW Koji Kog Laocorn VS Score Laocorn High Level Gameplay",
-    "publishedAt": "2026-12-02T16:00:22Z",
-    "durationSec": 621
-  },
-  {
-    "id": "xCDL6gw_ZUY",
-    "kind": "character-completion",
-    "channel": "ffCotwReplays",
-    "title": "Fatal Fury COTW IceSkyRain Laocorn VS TP Kim High Level Gameplay",
-    "publishedAt": "2026-12-01T15:00:35Z",
-    "durationSec": 418
-  },
-  {
-    "id": "G6BU30vANjo",
-    "kind": "character-completion",
-    "channel": "ffCotwReplays",
-    "title": "Fatal Fury COTW Ferno Laocorn VS RivenSnow Laocorn New Gameplay",
-    "publishedAt": "2026-11-20T20:16:24Z",
-    "durationSec": 403
-  },
-  {
-    "id": "SH7upqqzk70",
-    "kind": "character-completion",
-    "channel": "ffCotwReplays",
-    "title": "Fatal Fury COTW Koji KOG Laocorn VS Twitch Laocorn New Gameplay",
-    "publishedAt": "2026-11-20T02:29:00Z",
-    "durationSec": 612
-  },
-  {
-    "id": "YJgC7C0gobA",
-    "kind": "character-completion",
-    "channel": "ffCotwReplays",
-    "title": "Fatal Fury COTW Fairnm7 Laocorn VS Panpina Laocorn New Gameplay",
-    "publishedAt": "2026-11-19T20:51:18Z",
-    "durationSec": 529
-  },
-  {
-    "id": "ituyi8YQwbQ",
-    "kind": "character-completion",
-    "channel": "ffCotwReplays",
-    "title": "Fatal Fury COTW Narou Laocorn VS Fenritti Laocorn New Gameplay",
-    "publishedAt": "2026-11-19T16:07:28Z",
-    "durationSec": 475
   },
   {
     "id": "x46TlQqis4Y",
@@ -158,14 +70,6 @@
     "title": "KIM 🐺 PANPINA VS MOK 🐺 KIM | FATAL FURY COTW",
     "publishedAt": "2026-09-25T13:00:20Z",
     "durationSec": 311
-  },
-  {
-    "id": "4fj8CqpEBQU",
-    "kind": "character-completion",
-    "channel": "cotwReplays",
-    "title": "Hotaru (333) vs. Laocorn (ferno) | Fatal Fury COTW",
-    "publishedAt": "2026-12-03T21:00:22Z",
-    "durationSec": 552
   },
   {
     "id": "jR8EhpPWdAE",
@@ -230,22 +134,6 @@
     "title": "Fatal Fury COTW Kenshiro vs Hotaru",
     "publishedAt": "2026-07-05T16:00:02Z",
     "durationSec": 574
-  },
-  {
-    "id": "D8PkL1Tw--0",
-    "kind": "character-completion",
-    "channel": "nomiiAegis",
-    "title": "FF Season 3 ▰ Fever (LAOCORN) Vs Panpina (LAOCORN) ▰ FATAL FURY: CoTW High Level Gameplay",
-    "publishedAt": "2026-11-23T17:19:13Z",
-    "durationSec": 564
-  },
-  {
-    "id": "gD6IziBoVX4",
-    "kind": "character-completion",
-    "channel": "nomiiAegis",
-    "title": "FF Season 3 ▰ KOG (LAOCORN) Vs SCORE (LAOCORN) 🔥 ▰ FATAL FURY: CoTW High Level Gameplay",
-    "publishedAt": "2026-11-19T14:38:54Z",
-    "durationSec": 601
   },
   {
     "id": "7SlznPNkSJo",
@@ -878,6 +766,14 @@
     "title": "KIM 🐺 KOG VS GO1 🐺 KIM | FATAL FURY COTW",
     "publishedAt": "2026-09-25T11:00:21Z",
     "durationSec": 612
+  },
+  {
+    "id": "bQZoV9bmmZs",
+    "kind": "character-completion",
+    "channel": "dildilFatalFury",
+    "title": "FATAL FURY: CotW show Matchs Kaphwan VS Joe Higashi / Kaphwan Casuais entre amigos",
+    "publishedAt": "2026-12-15T19:18:58Z",
+    "durationSec": 1790
   },
   {
     "id": "SXXTA641Feg",

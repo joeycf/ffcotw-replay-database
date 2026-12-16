@@ -1,45 +1,30 @@
-## ⚠ ACTION REQUIRED
-
-2 self-expiring gate(s) are due:
-
-- **laocorn** (unreleased-character, due 2026-11-30)
-  laocorn should now be playable. If it is: confirm the name and spelling on snk-corp.co.jp/us/games/fatalfury-cotw/characters/, add --char-laocorn to design/handoff/tokens.css (the handoff already derived #D4AF37), add the same hex to accents in app/app.config.ts, add the fighter to ROSTER in scripts/characters.ts with the aliases its uploaders actually use (mined from titles, never guessed), drop this entry from UNRELEASED, map SNK's page slug in SLUG_TO_ID (scripts/roster-check.ts) and PAGE_SLUG (scripts/art.ts), then run `npm run data:characters`, `npm run data:art` (eyeball the bust crop; a novel pose needs a BUST_HEAD row) and `npm run data:og`, and fix the prose that counts the roster (README, characters.ts, app.config.ts). Also add a comboforge null for it in app/app.config.ts until `npm run verify:comboforge` says they carry it. If it has NOT shipped, re-date this row to the new window — do not delete it.
-
-- **patch-table** (stale-patch-table, due 2026-10-19)
-  The newest patch in scripts/patches.ts is 3.3.2, 57 days old (threshold 40). Run `npm run data:patch-check` against SNK's own news CMS — not the Steam feed, which stopped carrying version posts at Ver 1.1.7. If a patch shipped and is not in the table, every replay since is filed under the previous token: it renders, it filters, and it is wrong. If genuinely nothing shipped, that is fine — this warning costs one command.
-
-
-## ⚠ AN UNRELEASED FIGHTER MAY HAVE SHIPPED
-
-- **laocorn** appears in parser residue. Promote it — see scripts/expiries.ts.
-
 # CotW pipeline report
 
-- **5320** published records · **2305** players · **33** fighters
-- **704** pending review item(s) — absent from the site, never guessed
+- **5520** published records · **2358** players · **34** fighters
+- **691** pending review item(s) — absent from the site, never guessed
 - **0** duplicate id(s) resolved by intake precedence
 
 ## Per intake
 
 | intake | raw uploads | CotW-marked | parsed | published |
 | --- | ---: | ---: | ---: | ---: |
-| fatalFuryReplays | 6924 | 1594 | 1515 | 1515 |
-| wolfFgc | 2077 | 1421 | 1316 | 1316 |
-| svcHighlights | 783 | 730 | 693 | 693 |
-| ffCotwReplays | 812 | 811 | 678 | 678 |
-| bestOfSnk | 610 | 311 | 288 | 288 |
-| cotwReplays | 201 | 201 | 165 | 165 |
-| nomiiAegis | 463 | 425 | 171 | 171 |
-| bestOfFgc | 1533 | 368 | 343 | 343 |
-| dildilFatalFury | 2936 | 2180 | 23 | 23 |
+| fatalFuryReplays | 6929 | 1599 | 1591 | 1591 |
+| wolfFgc | 2081 | 1425 | 1387 | 1387 |
+| svcHighlights | 784 | 731 | 701 | 701 |
+| ffCotwReplays | 813 | 812 | 692 | 692 |
+| bestOfSnk | 611 | 312 | 295 | 295 |
+| cotwReplays | 203 | 203 | 176 | 176 |
+| nomiiAegis | 465 | 426 | 180 | 180 |
+| bestOfFgc | 1534 | 368 | 347 | 347 |
+| dildilFatalFury | 2945 | 2189 | 23 | 23 |
 | evoEvents | 2844 | 103 | 0 | 0 |
 | replayTheater | — | — | — | 128 |
 
 ## Tournament placements — Liquipedia Tier 1–2, CC BY-SA 3.0
 
-84 events with placements read; 45 of 2305 registry players carry a title (60 wins). 20 placed names are not in the registry yet — they are featured the day a replay of theirs is ingested, unless listed below as needing a human.
+84 events with placements read; 46 of 2358 registry players carry a title (65 wins). 19 placed names are not in the registry yet — they are featured the day a replay of theirs is ingested, unless listed below as needing a human.
 
-**Titled:** `xiaohai` 9W/1R · `go1` 6W/3R · `didimokof` 3W/3R · `darkangel` 4W/1R · `nemo` 1W/4R · `poongko` 1W/4R · `score` 2W/3R · `fenritti` 2W/2R · `kindevu` 0W/4R · `kojikog` 2W/2R · `laggia` 3W/1R · `zjz` 2W/2R · `abao` 2W/1R · `kula` 3W/0R · `lokof` 1W/2R · `reynald` 0W/3R · `thegio` 1W/2R · `abuomar` 1W/1R · `basher` 1W/1R · `dai` 1W/1R · `frezzer` 2W/0R · `neku` 1W/1R · `pangma` 2W/0R · `shadow-x` 1W/1R · `sharkurien` 0W/2R · `tamago` 1W/1R · `alex` 0W/1R · `alfinete` 1W/0R · `alioune` 0W/1R · `arusu` 0W/1R · `boros` 0W/1R · `cientifikof` 1W/0R · `diaphone` 1W/0R · `iceskyrain` 0W/1R · `javier-yagami` 0W/1R · `kaiser666` 1W/0R · `leffen` 0W/1R · `mok` 1W/0R · `monib` 0W/1R · `pida` 0W/1R · `rigosam` 0W/1R · `rondun` 0W/1R · `seis-mx` 1W/0R · `sosicknashfan` 1W/0R · `xyzzy` 1W/0R
+**Titled:** `xiaohai` 9W/1R · `elmaza` 5W/4R · `go1` 6W/3R · `didimokof` 3W/3R · `darkangel` 4W/1R · `nemo` 1W/4R · `poongko` 1W/4R · `score` 2W/3R · `fenritti` 2W/2R · `kindevu` 0W/4R · `kojikog` 2W/2R · `laggia` 3W/1R · `zjz` 2W/2R · `abao` 2W/1R · `kula` 3W/0R · `lokof` 1W/2R · `reynald` 0W/3R · `thegio` 1W/2R · `abuomar` 1W/1R · `basher` 1W/1R · `dai` 1W/1R · `frezzer` 2W/0R · `neku` 1W/1R · `pangma` 2W/0R · `shadow-x` 1W/1R · `sharkurien` 0W/2R · `tamago` 1W/1R · `alex` 0W/1R · `alfinete` 1W/0R · `alioune` 0W/1R · `arusu` 0W/1R · `boros` 0W/1R · `cientifikof` 1W/0R · `diaphone` 1W/0R · `iceskyrain` 0W/1R · `javier-yagami` 0W/1R · `kaiser666` 1W/0R · `leffen` 0W/1R · `mok` 1W/0R · `monib` 0W/1R · `pida` 0W/1R · `rigosam` 0W/1R · `rondun` 0W/1R · `seis-mx` 1W/0R · `sosicknashfan` 1W/0R · `xyzzy` 1W/0R
 
 **Need a human** (data/tournament-aliases.json — an id, or `null` to ignore):
 
@@ -54,16 +39,16 @@
 - `iceskyrain` → `iceskyrain` via name
 - `RonDun` → `rondun` via name
 
-**Waiting for footage** (18): b_HAUNT, bar_barXII, Cicak ⁽ⁿᵒ ᵖᵃᵍᵉ⁾, Coach Steve, Dany "El Maza", Dune, Gummy, H-DOPE, Hazz, K-TOP, Koopatj, MadoKula, mi2ha4, NaiWang, R.PunK, Redraven ⁽ⁿᵒ ᵖᵃᵍᵉ⁾, XiaoCai, yunwu
+**Waiting for footage** (17): b_HAUNT, bar_barXII, Cicak ⁽ⁿᵒ ᵖᵃᵍᵉ⁾, Coach Steve, Dune, Gummy, H-DOPE, Hazz, K-TOP, Koopatj, MadoKula, mi2ha4, NaiWang, R.PunK, Redraven ⁽ⁿᵒ ᵖᵃᵍᵉ⁾, XiaoCai, yunwu
 
 ## Misses
 
-- `no-marker` — 11039
+- `no-marker` — 11041
 - `vs-count` — 849
-- `no-char` — 703
-- `no-vs` — 577
-- `no-handle` — 521
-- `too-short` — 271
+- `no-char` — 690
+- `no-vs` — 586
+- `no-handle` — 348
+- `too-short` — 272
 - `before-floor` — 30
 - `slot-ambiguous` — 1
 
@@ -112,8 +97,8 @@ line with its literal text, instead of vanishing into a silently shorter side.
 - 6× `Treining Hayperdefense Justdefense counter hit zero frame especial move Ge`
 - 6× `Mirro Dream DildilFatalFury Assis`
 - 6× `HAYPERDEFENSE JUSTDEFENSE zero FRAME NO especial Move Haoshoukukem do Mr Kara`
-- … 1451 more
+- … 1284 more
 
-> Replay Theater: 145 dumped, 145 already known here, 0 candidates, 0 rebuilt, 128 carried (add-only), 128 total.
+> Replay Theater: 146 dumped, 146 already known here, 0 candidates, 0 rebuilt, 128 carried (add-only), 128 total.
 
-_Generated 2026-12-15T05:15:15.205Z_
+_Generated 2026-12-16T02:41:05.816Z_
