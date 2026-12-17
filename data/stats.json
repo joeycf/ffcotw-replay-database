@@ -1,6 +1,6 @@
 {
   "totals": {
-    "replays": 5530,
+    "replays": 5533,
     "characters": 34,
     "players": 2358,
     "byPatch": {
@@ -34,17 +34,19 @@
       "3.2.2": 323,
       "3.3.2": 367,
       "3.4.1": 337,
-      "3.5.3": 35
+      "3.5.3": 38
     }
   },
   "characterUsage": {
+    "terry-bogard": 631,
+    "rock-howard": 606,
+    "mr-karate": 495,
+    "hokutomaru": 298,
     "b-jenet": 320,
     "cristiano-ronaldo": 371,
     "vox-reaper": 359,
-    "terry-bogard": 630,
     "tizoc": 468,
     "kevin-rian": 304,
-    "mr-karate": 493,
     "andy-bogard": 338,
     "manjiro-sano": 185,
     "ken": 459,
@@ -55,8 +57,6 @@
     "ken-ryuguji": 127,
     "laocorn": 198,
     "mai-shiranui": 289,
-    "hokutomaru": 297,
-    "rock-howard": 604,
     "salvatore-ganacci": 207,
     "chun-li": 322,
     "kenshiro": 337,
@@ -804,13 +804,15 @@
       "hokutomaru": 1
     },
     "3.5.3": {
+      "terry-bogard": 3,
+      "rock-howard": 3,
+      "mr-karate": 6,
+      "hokutomaru": 2,
       "b-jenet": 5,
       "cristiano-ronaldo": 4,
       "vox-reaper": 3,
-      "terry-bogard": 2,
       "tizoc": 4,
       "kevin-rian": 2,
-      "mr-karate": 4,
       "andy-bogard": 4,
       "manjiro-sano": 3,
       "ken": 4,
@@ -821,8 +823,6 @@
       "ken-ryuguji": 3,
       "laocorn": 4,
       "mai-shiranui": 1,
-      "hokutomaru": 1,
-      "rock-howard": 1,
       "salvatore-ganacci": 2,
       "chun-li": 3,
       "kenshiro": 2,
@@ -835,6 +835,30 @@
   "playerCharacters": {
     "123456": {
       "marco-rodrigues": 1
+    },
+    "kaiser": {
+      "terry-bogard": 105,
+      "mr-karate": 1
+    },
+    "chuchuzera": {
+      "rock-howard": 12,
+      "hotaru-futaba": 17,
+      "blue-mary": 2,
+      "chun-li": 1
+    },
+    "kang": {
+      "mr-karate": 6,
+      "hotaru-futaba": 6
+    },
+    "ivanndif": {
+      "hokutomaru": 4
+    },
+    "panta": {
+      "mr-karate": 1,
+      "kevin-rian": 6,
+      "wolfgang-krauser": 2,
+      "chun-li": 1,
+      "marco-rodrigues": 3
     },
     "alex5mith": {
       "b-jenet": 21
@@ -892,10 +916,6 @@
       "b-jenet": 1,
       "tizoc": 1
     },
-    "kang": {
-      "mr-karate": 5,
-      "hotaru-futaba": 6
-    },
     "brother-bogard": {
       "andy-bogard": 23,
       "terry-bogard": 13,
@@ -926,16 +946,6 @@
     },
     "ratao-sarrant": {
       "nightmare-geese": 12
-    },
-    "kaiser": {
-      "terry-bogard": 104,
-      "mr-karate": 1
-    },
-    "chuchuzera": {
-      "hotaru-futaba": 17,
-      "rock-howard": 10,
-      "blue-mary": 2,
-      "chun-li": 1
     },
     "kidpunk": {
       "joe-higashi": 8
@@ -1630,12 +1640,6 @@
       "chun-li": 4,
       "kim-jae-hoon": 3,
       "andy-bogard": 3
-    },
-    "panta": {
-      "kevin-rian": 6,
-      "wolfgang-krauser": 2,
-      "chun-li": 1,
-      "marco-rodrigues": 3
     },
     "arusu-grant": {
       "vox-reaper": 65,
@@ -3736,9 +3740,6 @@
     },
     "arcadex": {
       "wolfgang-krauser": 1
-    },
-    "ivanndif": {
-      "hokutomaru": 3
     },
     "bobdylan": {
       "ken": 10,

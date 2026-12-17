@@ -1,23 +1,35 @@
+## ⚠ ACTION REQUIRED
+
+1 self-expiring gate(s) are due:
+
+- **reina** (unreleased-character, due 2026-12-17)
+  reina should now be playable. If it is: confirm the name and spelling on snk-corp.co.jp/us/games/fatalfury-cotw/characters/, check that design/handoff/tokens.css still carries --char-reina: #DF90F9 (it went in while the fighter was announced; the comment beside it says whether the handoff chose it or it was DERIVED in-session), add the same hex to accents in app/app.config.ts, add the fighter to ROSTER in scripts/characters.ts with the aliases its uploaders actually use (mined from titles, never guessed), drop this entry from UNRELEASED, map SNK's page slug in SLUG_TO_ID (scripts/roster-check.ts) and PAGE_SLUG (scripts/art.ts), then run `npm run data:characters`, `npm run data:art` (eyeball the bust crop; a novel pose needs a BUST_HEAD row) and `npm run data:og`, and fix the prose that counts the roster (README, characters.ts, app.config.ts). Also add a comboforge null for it in app/app.config.ts until `npm run verify:comboforge` says they carry it. If it has NOT shipped, re-date this row to the new window — do not delete it.
+
+
+## ⚠ AN UNRELEASED FIGHTER MAY HAVE SHIPPED
+
+- **reina** appears in parser residue. Promote it — see scripts/expiries.ts.
+
 # CotW pipeline report
 
-- **5530** published records · **2358** players · **34** fighters
-- **691** pending review item(s) — absent from the site, never guessed
+- **5533** published records · **2358** players · **34** fighters
+- **692** pending review item(s) — absent from the site, never guessed
 - **0** duplicate id(s) resolved by intake precedence
 
 ## Per intake
 
 | intake | raw uploads | CotW-marked | parsed | published |
 | --- | ---: | ---: | ---: | ---: |
-| fatalFuryReplays | 6932 | 1602 | 1594 | 1594 |
-| wolfFgc | 2086 | 1430 | 1392 | 1392 |
+| fatalFuryReplays | 6938 | 1608 | 1596 | 1596 |
+| wolfFgc | 2093 | 1437 | 1392 | 1392 |
 | svcHighlights | 785 | 732 | 702 | 702 |
 | ffCotwReplays | 814 | 813 | 693 | 693 |
-| bestOfSnk | 611 | 312 | 295 | 295 |
+| bestOfSnk | 612 | 313 | 296 | 296 |
 | cotwReplays | 203 | 203 | 176 | 176 |
-| nomiiAegis | 467 | 428 | 180 | 180 |
-| bestOfFgc | 1535 | 368 | 347 | 347 |
-| dildilFatalFury | 2947 | 2191 | 23 | 23 |
-| evoEvents | 2844 | 103 | 0 | 0 |
+| nomiiAegis | 471 | 431 | 180 | 180 |
+| bestOfFgc | 1536 | 368 | 347 | 347 |
+| dildilFatalFury | 2954 | 2198 | 23 | 23 |
+| evoEvents | 2845 | 103 | 0 | 0 |
 | replayTheater | — | — | — | 128 |
 
 ## Tournament placements — Liquipedia Tier 1–2, CC BY-SA 3.0
@@ -43,12 +55,12 @@
 
 ## Misses
 
-- `no-marker` — 11042
-- `vs-count` — 850
-- `no-char` — 690
-- `no-vs` — 589
-- `no-handle` — 348
-- `too-short` — 272
+- `no-marker` — 11045
+- `vs-count` — 856
+- `no-char` — 691
+- `no-vs` — 593
+- `no-handle` — 356
+- `too-short` — 274
 - `before-floor` — 30
 - `slot-ambiguous` — 1
 
@@ -97,8 +109,8 @@ line with its literal text, instead of vanishing into a silently shorter side.
 - 6× `Treining Hayperdefense Justdefense counter hit zero frame especial move Ge`
 - 6× `Mirro Dream DildilFatalFury Assis`
 - 6× `HAYPERDEFENSE JUSTDEFENSE zero FRAME NO especial Move Haoshoukukem do Mr Kara`
-- … 1288 more
+- … 1304 more
 
-> Replay Theater: 147 dumped, 147 already known here, 0 candidates, 0 rebuilt, 128 carried (add-only), 128 total.
+> Replay Theater: 148 dumped, 148 already known here, 0 candidates, 0 rebuilt, 128 carried (add-only), 128 total.
 
-_Generated 2026-12-16T19:00:40.917Z_
+_Generated 2026-12-17T15:09:10.958Z_
