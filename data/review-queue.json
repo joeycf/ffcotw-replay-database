@@ -1,11 +1,27 @@
 [
   {
+    "id": "Hq19k1Dl6us",
+    "kind": "character-completion",
+    "channel": "fatalFuryReplays",
+    "title": "FF COTW ▰ ZJZ (Reina) vs SCORE (Reina) ▰ Fatal Fury CotW DLC: Reina Day 1",
+    "publishedAt": "2026-12-17T15:15:34Z",
+    "durationSec": 701
+  },
+  {
     "id": "EFFbsSVV-ko",
     "kind": "slot-ambiguous",
     "channel": "fatalFuryReplays",
     "title": "FF:CotW 🔥 GGGGGG (Rock) vs AIGOO (Vox Reaper) & OPANTS (Kain) 🔥 FATAL FURY CotW OPEN BETA GAMEPLAY",
     "publishedAt": "2025-02-21T15:54:32Z",
     "durationSec": 481
+  },
+  {
+    "id": "1ZFa6G4ThDs",
+    "kind": "character-completion",
+    "channel": "wolfFgc",
+    "title": "FF:CotW 🐺 Player1 (Reina) vs Player2 (Reina)⭐Replay Match - FATAL FURY: CotW - 12/26",
+    "publishedAt": "2026-12-18T08:30:35Z",
+    "durationSec": 452
   },
   {
     "id": "58zziMPfORI",
@@ -72,12 +88,28 @@
     "durationSec": 436
   },
   {
+    "id": "S83J2Ox9BRQ",
+    "kind": "character-completion",
+    "channel": "bestOfSnk",
+    "title": "REINA 🐺 GO1 VS FAIRNM7 🐺 REINA | FATAL FURY COTW",
+    "publishedAt": "2026-12-17T21:00:15Z",
+    "durationSec": 235
+  },
+  {
     "id": "_CGvYzt3Kjk",
     "kind": "character-completion",
     "channel": "bestOfSnk",
     "title": "KIM 🐺 PANPINA VS MOK 🐺 KIM | FATAL FURY COTW",
     "publishedAt": "2026-09-25T13:00:20Z",
     "durationSec": 311
+  },
+  {
+    "id": "9Mx1uTYTPlE",
+    "kind": "character-completion",
+    "channel": "cotwReplays",
+    "title": "GO1 vs fairnm7 | High-Level Reina Mirror Match | Fatal Fury: City of the Wolves",
+    "publishedAt": "2026-12-17T22:30:15Z",
+    "durationSec": 269
   },
   {
     "id": "jR8EhpPWdAE",
@@ -142,6 +174,14 @@
     "title": "Fatal Fury COTW Kenshiro vs Hotaru",
     "publishedAt": "2026-07-05T16:00:02Z",
     "durationSec": 574
+  },
+  {
+    "id": "xtzGehSV_G4",
+    "kind": "character-completion",
+    "channel": "nomiiAegis",
+    "title": "FF Season 3 ▰ Keitoless (REINA) Vs Justin Wong (REINA) 🔥 ▰ FATAL FURY: CoTW High Level Gameplay",
+    "publishedAt": "2026-12-17T20:25:02Z",
+    "durationSec": 327
   },
   {
     "id": "7SlznPNkSJo",
@@ -774,6 +814,30 @@
     "title": "KIM 🐺 KOG VS GO1 🐺 KIM | FATAL FURY COTW",
     "publishedAt": "2026-09-25T11:00:21Z",
     "durationSec": 612
+  },
+  {
+    "id": "cbVamOCVsx8",
+    "kind": "character-completion",
+    "channel": "dildilFatalFury",
+    "title": "FATAL FURY: CotW Kaphwan VS Kaphwan Casuais entre Amigos",
+    "publishedAt": "2026-12-17T16:47:40Z",
+    "durationSec": 1082
+  },
+  {
+    "id": "aZ4U3Ksavd4",
+    "kind": "character-completion",
+    "channel": "dildilFatalFury",
+    "title": "FATAL FURY: CotW Kaphwan VS Kaphwan Casuais entre Amigos",
+    "publishedAt": "2026-12-17T16:44:54Z",
+    "durationSec": 1163
+  },
+  {
+    "id": "dR4vvbFss1o",
+    "kind": "character-completion",
+    "channel": "dildilFatalFury",
+    "title": "FATAL FURY: CotW Kaphwan VS Kaphwan Casuais entre Amigos",
+    "publishedAt": "2026-12-17T16:41:56Z",
+    "durationSec": 1343
   },
   {
     "id": "bQZoV9bmmZs",

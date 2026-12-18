@@ -13,22 +13,22 @@
 # CotW pipeline report
 
 - **5533** published records · **2358** players · **34** fighters
-- **692** pending review item(s) — absent from the site, never guessed
+- **700** pending review item(s) — absent from the site, never guessed
 - **0** duplicate id(s) resolved by intake precedence
 
 ## Per intake
 
 | intake | raw uploads | CotW-marked | parsed | published |
 | --- | ---: | ---: | ---: | ---: |
-| fatalFuryReplays | 6938 | 1608 | 1596 | 1596 |
-| wolfFgc | 2093 | 1437 | 1392 | 1392 |
-| svcHighlights | 785 | 732 | 702 | 702 |
-| ffCotwReplays | 814 | 813 | 693 | 693 |
-| bestOfSnk | 612 | 313 | 296 | 296 |
-| cotwReplays | 203 | 203 | 176 | 176 |
-| nomiiAegis | 471 | 431 | 180 | 180 |
-| bestOfFgc | 1536 | 368 | 347 | 347 |
-| dildilFatalFury | 2954 | 2198 | 23 | 23 |
+| fatalFuryReplays | 6943 | 1613 | 1596 | 1596 |
+| wolfFgc | 2101 | 1445 | 1392 | 1392 |
+| svcHighlights | 787 | 734 | 702 | 702 |
+| ffCotwReplays | 817 | 816 | 693 | 693 |
+| bestOfSnk | 613 | 314 | 296 | 296 |
+| cotwReplays | 204 | 204 | 176 | 176 |
+| nomiiAegis | 476 | 436 | 180 | 180 |
+| bestOfFgc | 1537 | 368 | 347 | 347 |
+| dildilFatalFury | 2957 | 2201 | 23 | 23 |
 | evoEvents | 2845 | 103 | 0 | 0 |
 | replayTheater | — | — | — | 128 |
 
@@ -55,11 +55,11 @@
 
 ## Misses
 
-- `no-marker` — 11045
+- `no-marker` — 11046
 - `vs-count` — 856
-- `no-char` — 691
-- `no-vs` — 593
-- `no-handle` — 356
+- `no-char` — 699
+- `no-vs` — 595
+- `no-handle` — 374
 - `too-short` — 274
 - `before-floor` — 30
 - `slot-ambiguous` — 1
@@ -109,8 +109,8 @@ line with its literal text, instead of vanishing into a silently shorter side.
 - 6× `Treining Hayperdefense Justdefense counter hit zero frame especial move Ge`
 - 6× `Mirro Dream DildilFatalFury Assis`
 - 6× `HAYPERDEFENSE JUSTDEFENSE zero FRAME NO especial Move Haoshoukukem do Mr Kara`
-- … 1304 more
+- … 1329 more
 
-> Replay Theater: 148 dumped, 148 already known here, 0 candidates, 0 rebuilt, 128 carried (add-only), 128 total.
+> Replay Theater: 150 dumped, 150 already known here, 0 candidates, 0 rebuilt, 128 carried (add-only), 128 total.
 
-_Generated 2026-12-17T15:09:10.958Z_
+_Generated 2026-12-18T15:04:52.128Z_
