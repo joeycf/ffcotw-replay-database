@@ -13,23 +13,23 @@
 # CotW pipeline report
 
 - **5533** published records · **2358** players · **34** fighters
-- **700** pending review item(s) — absent from the site, never guessed
+- **701** pending review item(s) — absent from the site, never guessed
 - **0** duplicate id(s) resolved by intake precedence
 
 ## Per intake
 
 | intake | raw uploads | CotW-marked | parsed | published |
 | --- | ---: | ---: | ---: | ---: |
-| fatalFuryReplays | 6946 | 1616 | 1596 | 1596 |
-| wolfFgc | 2106 | 1450 | 1392 | 1392 |
+| fatalFuryReplays | 6951 | 1620 | 1596 | 1596 |
+| wolfFgc | 2111 | 1455 | 1392 | 1392 |
 | svcHighlights | 788 | 735 | 702 | 702 |
-| ffCotwReplays | 820 | 819 | 693 | 693 |
-| bestOfSnk | 614 | 315 | 296 | 296 |
-| cotwReplays | 205 | 205 | 176 | 176 |
-| nomiiAegis | 477 | 437 | 180 | 180 |
-| bestOfFgc | 1538 | 368 | 347 | 347 |
-| dildilFatalFury | 2971 | 2215 | 23 | 23 |
-| evoEvents | 2845 | 103 | 0 | 0 |
+| ffCotwReplays | 823 | 822 | 693 | 693 |
+| bestOfSnk | 615 | 315 | 296 | 296 |
+| cotwReplays | 206 | 206 | 176 | 176 |
+| nomiiAegis | 483 | 443 | 180 | 180 |
+| bestOfFgc | 1539 | 368 | 347 | 347 |
+| dildilFatalFury | 2977 | 2221 | 23 | 23 |
+| evoEvents | 2846 | 103 | 0 | 0 |
 | replayTheater | — | — | — | 128 |
 
 ## Tournament placements — Liquipedia Tier 1–2, CC BY-SA 3.0
@@ -55,12 +55,12 @@
 
 ## Misses
 
-- `no-marker` — 11047
+- `no-marker` — 11051
 - `vs-count` — 869
-- `no-char` — 699
-- `no-vs` — 598
-- `no-handle` — 387
-- `too-short` — 274
+- `no-char` — 700
+- `no-vs` — 604
+- `no-handle` — 402
+- `too-short` — 277
 - `before-floor` — 30
 - `slot-ambiguous` — 1
 
@@ -109,8 +109,8 @@ line with its literal text, instead of vanishing into a silently shorter side.
 - 6× `FT DildilfatalFury MarcosAssis`
 - 6× `Treining Hayperdefense Justdefense counter hit zero frame especial move Ge`
 - 6× `Mirro Dream DildilFatalFury Assis`
-- … 1350 more
+- … 1370 more
 
 > Replay Theater: 150 dumped, 150 already known here, 0 candidates, 0 rebuilt, 128 carried (add-only), 128 total.
 
-_Generated 2026-12-19T14:16:37.090Z_
+_Generated 2026-12-20T14:37:51.492Z_
