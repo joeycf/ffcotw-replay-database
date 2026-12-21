@@ -127,7 +127,7 @@ major bump that its own notes place _inside_ Season 2.
 **Nothing folds.** 1.1.3 → 1.1.7 are five separately announced balance updates
 in six weeks; folding on Z would erase all five.
 
-## The roster is 35
+## The roster is 35, plus 1 announced
 
 Enumerated from SNK's own character index. Kim Kaphwan joined with Ver.3.2.2 on
 2026-09-18; the Tokyo Revengers pair, Manjiro "Mikey" Sano and Ken "Draken"
@@ -136,8 +136,12 @@ Ryuguji, with Ver.3.3.2 on 2026-10-19; and Laocorn (Laocorn Gaudeamus, from the
 guest, named on SNK's **press** path on 2026-10-10 — a different feed from the
 game site's news CMS, which posted her reveal on 12-10. Her data shipped in
 Ver.3.5.3 (2026-12-14), she unlocked on 2026-12-17 and joined the roster on
-2026-12-21, which leaves `UNRELEASED` (`scripts/expiries.ts`) empty. Laocorn's
-accent came from the design handoff rather than being derived.
+2026-12-21. Season 4 "starts in January 2027" (SNK's announcement trailer,
+2026-11-29), and its first fighter is not named, though press read an SNK
+teaser clip as the pilot Alfred. That slot waits in `UNRELEASED`
+(`scripts/expiries.ts`) as a row that fires on 2027-01-31 and watches upload
+titles for "Alfred". Laocorn's accent came from the design handoff rather than
+being derived.
 
 A fighter the handoff predates gets an accent **derived** by the handoff's own
 method (the header of `design/handoff/tokens.css`): the anchor hue sampled from

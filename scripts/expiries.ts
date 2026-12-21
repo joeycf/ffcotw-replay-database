@@ -66,7 +66,8 @@ import type { Expiry } from '../types/index';
  * Kaphwan September, Laocorn November, with "mystery fighters slated for
  * release in October and December". Rick, Duck, Kaphwan, Mikey, Draken,
  * Laocorn and Reina (the December slot) have shipped and are on the roster;
- * UNRELEASED is empty until SNK names the next fighter.
+ * the row below is Season 4's first slot, announced for January 2027 with no
+ * fighter named.
  *
  * Kaphwan shipped on 2026-09-18 (Ver.3.2.2), twelve days before his
  * window-close row would have fired. The manual data:patch-check and
@@ -126,6 +127,43 @@ export const UNRELEASED: {
   // Ver.3.3.2 on 2026-10-19 and was promoted on 2026-10-30; their rows are gone.
   // Their `detect` needles live on in SELFTEST_ROWS below, which is where the
   // nickname-not-id rule is proved.
+  //
+  // ── SEASON 4 OPENS IN JANUARY 2027, AND ITS FIRST FIGHTER IS NOT NAMED ──────
+  // SNK OFFICIAL's "Season 4 Announcement Trailer" (YouTube O_elBaGKwW4,
+  // 2026-11-29): "FATAL FURY: City of the Wolves Season 4 starts in January
+  // 2027!" That is a month, not a fighter. SNK opened Seasons 2 and 3 with a
+  // fighter on day one ("DLC fighter Kim Jae Hoon kicks off Season 2", Steam
+  // 2026-01-22; "Season 3 of City of the Wolves starts today! First on the DLC
+  // fight card is boxing legend Rick Strowd!", press 2026.07.23), so this row
+  // expects one in January and fires at window close, by the month rule above.
+  //
+  // Nobody is named. Posted the same minute, a 16 s SNK clip titled only "🛩️"
+  // (aUB4AY62Rk8), an animated plane by press accounts, is read as a tease of
+  // the pilot Alfred (Gematsu: "Alfred has been teased as the first new
+  // character"). On 2026-12-21 no SNK text names him: not the English or
+  // Japanese press path, not the news CMS, not Steam, and the character index
+  // still pages 35 fighters. So the id is a slot id, as the October and
+  // December slots' were, and `detect` carries the teased name, which an
+  // uploader would type where nobody will type the id. 'alfred' is in 0 of
+  // 19,355 raw titles and in no published record, player or queue item today;
+  // as a substring it would also catch an "Alfredo", at the cost of one
+  // dismissed warning. Re-key the row to the fighter's id when SNK names them,
+  // as 's3-december-mystery' became 'reina'.
+  //
+  // Not this row: SNK's fan vote (fatalfury-cotw-fanvote.com, announced
+  // 2026-12-18, voting until 2027-01-04) adds one of 20 fighters from other SNK
+  // games, "Coming in 2027". No month and no name yet, so nothing to gate.
+  {
+    id: 's4-january-mystery',
+    releases: '2027-01-31',
+    detect: ['alfred'],
+    note:
+      'Season 4, which SNK says "starts in January 2027" (SNK OFFICIAL YouTube O_elBaGKwW4, ' +
+      '2026-11-29). Its first fighter is not named; an SNK clip posted with the trailer ' +
+      '(aUB4AY62Rk8, a plane) is read by press as a tease of the pilot Alfred, hence the ' +
+      'needle. Fires at window close. Re-key this row to the fighter id once SNK names them; ' +
+      'the accent is derived at promotion, never invented here.',
+  },
 ];
 
 /**

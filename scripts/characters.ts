@@ -95,8 +95,9 @@ interface RosterEntry {
 
 /**
  * Thirty-five released fighters. Reina, the TEKKEN 8 guest and Season 3's
- * December slot, was the last to arrive (Ver.3.5.3, unlocked 2026-12-17);
- * UNRELEASED in expiries.ts is empty until SNK names the next fighter.
+ * December slot, was the last to arrive (Ver.3.5.3, unlocked 2026-12-17).
+ * UNRELEASED in expiries.ts holds Season 4's January slot, whose fighter SNK
+ * has not named yet; it arrives on release day like the rest.
  *
  * Laocorn's accent was already in the design handoff, so his promotion
  * (Ver.3.4.1) needed no derivation, as Kaphwan's did not. The Tokyo Revengers
