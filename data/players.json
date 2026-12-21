@@ -52,6 +52,10 @@
     "handle": "5BIGBOOMS"
   },
   {
+    "id": "5smallcat",
+    "handle": "5smallcat"
+  },
+  {
     "id": "610mx",
     "handle": "610MX"
   },
@@ -1857,7 +1861,7 @@
   },
   {
     "id": "danielfoka",
-    "handle": "DANIELFOKA"
+    "handle": "Danielfoka"
   },
   {
     "id": "danpontes",
@@ -2888,7 +2892,7 @@
   },
   {
     "id": "ferno",
-    "handle": "Ferno"
+    "handle": "ferno"
   },
   {
     "id": "ferps",
@@ -4940,6 +4944,10 @@
     "handle": "KENNETH"
   },
   {
+    "id": "kenshiro",
+    "handle": "KENSHIRO"
+  },
+  {
     "id": "kensoud",
     "handle": "KensouD"
   },
@@ -5254,6 +5262,10 @@
     "handle": "Kotir"
   },
   {
+    "id": "kou",
+    "handle": "KOU"
+  },
+  {
     "id": "koudelka",
     "handle": "KOUDELKA"
   },
@@ -5559,6 +5571,10 @@
   {
     "id": "leon",
     "handle": "LEON"
+  },
+  {
+    "id": "leonidas",
+    "handle": "LEONIDAS"
   },
   {
     "id": "leovegabrasil",
@@ -5869,7 +5885,7 @@
   },
   {
     "id": "madkof",
-    "handle": "MadkoF"
+    "handle": "MadKof"
   },
   {
     "id": "maestro-limpio",
@@ -5894,6 +5910,10 @@
   {
     "id": "maigo",
     "handle": "MAIGO"
+  },
+  {
+    "id": "mainmanswe",
+    "handle": "MainManSWE"
   },
   {
     "id": "majorboy",
@@ -6410,8 +6430,12 @@
     "handle": "MOROZIN"
   },
   {
+    "id": "moso-trux",
+    "handle": "MOSO TRUX"
+  },
+  {
     "id": "mosotrux",
-    "handle": "MOSOTRUX"
+    "handle": "MosoTrux"
   },
   {
     "id": "moster-big",
@@ -6464,6 +6488,10 @@
   {
     "id": "mrgato",
     "handle": "MRGATO"
+  },
+  {
+    "id": "mrick",
+    "handle": "Mrick"
   },
   {
     "id": "mrk",
@@ -7228,7 +7256,7 @@
   },
   {
     "id": "papina",
-    "handle": "PAPINA"
+    "handle": "Papina"
   },
   {
     "id": "parasite",
@@ -7376,11 +7404,11 @@
   },
   {
     "id": "photoshop",
-    "handle": "PHOTOSHOP"
+    "handle": "Photoshop"
   },
   {
     "id": "phtziol",
-    "handle": "PHTZIOL"
+    "handle": "PHTZioL"
   },
   {
     "id": "pida",
@@ -7491,7 +7519,7 @@
   },
   {
     "id": "poongko",
-    "handle": "PoongKo",
+    "handle": "Poongko",
     "featured": true,
     "extra": {
       "titles": [
@@ -7541,6 +7569,10 @@
     "handle": "Potatomato"
   },
   {
+    "id": "pox515",
+    "handle": "POX515"
+  },
+  {
     "id": "primeiro-neutro",
     "handle": "PRIMEIRO NEUTRO"
   },
@@ -7563,6 +7595,10 @@
   {
     "id": "profe",
     "handle": "Profe"
+  },
+  {
+    "id": "profss",
+    "handle": "PROFSS"
   },
   {
     "id": "pronome-neutro",
@@ -7988,7 +8024,7 @@
   },
   {
     "id": "rockpon",
-    "handle": "rockpon"
+    "handle": "Rockpon"
   },
   {
     "id": "rockspirit",
@@ -8178,6 +8214,10 @@
     "handle": "SAKUJIRO"
   },
   {
+    "id": "sakura",
+    "handle": "Sakura"
+  },
+  {
     "id": "saladbar",
     "handle": "SALADBAR"
   },
@@ -8315,6 +8355,10 @@
   {
     "id": "scott-kaye",
     "handle": "SCOTT KAYE"
+  },
+  {
+    "id": "screashade",
+    "handle": "SCREASHADE"
   },
   {
     "id": "scunsion",
@@ -8574,6 +8618,10 @@
     "handle": "SHRUB"
   },
   {
+    "id": "shunkichi",
+    "handle": "Shunkichi"
+  },
+  {
     "id": "shuriken",
     "handle": "Shuriken"
   },
@@ -8591,7 +8639,7 @@
   },
   {
     "id": "silvers",
-    "handle": "SilverS"
+    "handle": "Silvers"
   },
   {
     "id": "simon",
@@ -8793,6 +8841,10 @@
     "handle": "SOULBLADE"
   },
   {
+    "id": "soulkzk",
+    "handle": "Soulkzk"
+  },
+  {
     "id": "soyupapa",
     "handle": "Soyupapa"
   },
@@ -8871,6 +8923,10 @@
   {
     "id": "steak",
     "handle": "Steak"
+  },
+  {
+    "id": "stefight",
+    "handle": "Stefight"
   },
   {
     "id": "steven-segal",
@@ -9261,6 +9317,10 @@
     "handle": "THELASTHERO97"
   },
   {
+    "id": "themainmanswe",
+    "handle": "TheMainManSWE"
+  },
+  {
     "id": "theredfor",
     "handle": "THEREDFOR"
   },
@@ -9549,6 +9609,10 @@
     "handle": "ULI"
   },
   {
+    "id": "umehara",
+    "handle": "UMEHARA"
+  },
+  {
     "id": "umg",
     "handle": "UMG"
   },
@@ -9651,6 +9715,10 @@
   {
     "id": "vansthor",
     "handle": "VANSTHOR"
+  },
+  {
+    "id": "vasiliek",
+    "handle": "VASILIEK"
   },
   {
     "id": "velozcity",

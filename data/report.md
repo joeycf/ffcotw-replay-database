@@ -1,40 +1,28 @@
-## ⚠ ACTION REQUIRED
-
-1 self-expiring gate(s) are due:
-
-- **reina** (unreleased-character, due 2026-12-17)
-  reina should now be playable. If it is: confirm the name and spelling on snk-corp.co.jp/us/games/fatalfury-cotw/characters/, check that design/handoff/tokens.css still carries --char-reina: #DF90F9 (it went in while the fighter was announced; the comment beside it says whether the handoff chose it or it was DERIVED in-session), add the same hex to accents in app/app.config.ts, add the fighter to ROSTER in scripts/characters.ts with the aliases its uploaders actually use (mined from titles, never guessed), drop this entry from UNRELEASED, map SNK's page slug in SLUG_TO_ID (scripts/roster-check.ts) and PAGE_SLUG (scripts/art.ts), then run `npm run data:characters`, `npm run data:art` (eyeball the bust crop; a novel pose needs a BUST_HEAD row) and `npm run data:og`, and fix the prose that counts the roster (README, characters.ts, app.config.ts). Also add a comboforge null for it in app/app.config.ts until `npm run verify:comboforge` says they carry it. If it has NOT shipped, re-date this row to the new window — do not delete it.
-
-
-## ⚠ AN UNRELEASED FIGHTER MAY HAVE SHIPPED
-
-- **reina** appears in parser residue. Promote it — see scripts/expiries.ts.
-
 # CotW pipeline report
 
-- **5533** published records · **2358** players · **34** fighters
-- **701** pending review item(s) — absent from the site, never guessed
+- **5596** published records · **2375** players · **35** fighters
+- **694** pending review item(s) — absent from the site, never guessed
 - **0** duplicate id(s) resolved by intake precedence
 
 ## Per intake
 
 | intake | raw uploads | CotW-marked | parsed | published |
 | --- | ---: | ---: | ---: | ---: |
-| fatalFuryReplays | 6951 | 1620 | 1596 | 1596 |
-| wolfFgc | 2111 | 1455 | 1392 | 1392 |
-| svcHighlights | 788 | 735 | 702 | 702 |
-| ffCotwReplays | 823 | 822 | 693 | 693 |
-| bestOfSnk | 615 | 315 | 296 | 296 |
-| cotwReplays | 206 | 206 | 176 | 176 |
-| nomiiAegis | 483 | 443 | 180 | 180 |
+| fatalFuryReplays | 6954 | 1623 | 1615 | 1615 |
+| wolfFgc | 2112 | 1456 | 1413 | 1413 |
+| svcHighlights | 788 | 735 | 705 | 705 |
+| ffCotwReplays | 826 | 825 | 700 | 700 |
+| bestOfSnk | 616 | 315 | 298 | 298 |
+| cotwReplays | 207 | 207 | 178 | 178 |
+| nomiiAegis | 485 | 445 | 189 | 189 |
 | bestOfFgc | 1539 | 368 | 347 | 347 |
-| dildilFatalFury | 2977 | 2221 | 23 | 23 |
+| dildilFatalFury | 2982 | 2226 | 23 | 23 |
 | evoEvents | 2846 | 103 | 0 | 0 |
 | replayTheater | — | — | — | 128 |
 
 ## Tournament placements — Liquipedia Tier 1–2, CC BY-SA 3.0
 
-84 events with placements read; 46 of 2358 registry players carry a title (65 wins). 19 placed names are not in the registry yet — they are featured the day a replay of theirs is ingested, unless listed below as needing a human.
+84 events with placements read; 46 of 2375 registry players carry a title (65 wins). 19 placed names are not in the registry yet — they are featured the day a replay of theirs is ingested, unless listed below as needing a human.
 
 **Titled:** `xiaohai` 9W/1R · `elmaza` 5W/4R · `go1` 6W/3R · `didimokof` 3W/3R · `darkangel` 4W/1R · `nemo` 1W/4R · `poongko` 1W/4R · `score` 2W/3R · `fenritti` 2W/2R · `kindevu` 0W/4R · `kojikog` 2W/2R · `laggia` 3W/1R · `zjz` 2W/2R · `abao` 2W/1R · `kula` 3W/0R · `lokof` 1W/2R · `reynald` 0W/3R · `thegio` 1W/2R · `abuomar` 1W/1R · `basher` 1W/1R · `dai` 1W/1R · `frezzer` 2W/0R · `neku` 1W/1R · `pangma` 2W/0R · `shadow-x` 1W/1R · `sharkurien` 0W/2R · `tamago` 1W/1R · `alex` 0W/1R · `alfinete` 1W/0R · `alioune` 0W/1R · `arusu` 0W/1R · `boros` 0W/1R · `cientifikof` 1W/0R · `diaphone` 1W/0R · `iceskyrain` 0W/1R · `javier-yagami` 0W/1R · `kaiser666` 1W/0R · `leffen` 0W/1R · `mok` 1W/0R · `monib` 0W/1R · `pida` 0W/1R · `rigosam` 0W/1R · `rondun` 0W/1R · `seis-mx` 1W/0R · `sosicknashfan` 1W/0R · `xyzzy` 1W/0R
 
@@ -55,11 +43,11 @@
 
 ## Misses
 
-- `no-marker` — 11051
-- `vs-count` — 869
-- `no-char` — 700
-- `no-vs` — 604
-- `no-handle` — 402
+- `no-marker` — 11052
+- `vs-count` — 864
+- `no-char` — 693
+- `no-vs` — 612
+- `no-handle` — 358
 - `too-short` — 277
 - `before-floor` — 30
 - `slot-ambiguous` — 1
@@ -104,13 +92,13 @@ line with its literal text, instead of vanishing into a silently shorter side.
 - 7× `Rankeada DildilfatalFury`
 - 7× `Dream DildilfatalFury Correia`
 - 7× `DildilFatalFury Klebin`
-- 6× `Drean Kaphwan Reina DildilfatalFury FKang`
 - 6× `Kaphwan`
 - 6× `FT DildilfatalFury MarcosAssis`
 - 6× `Treining Hayperdefense Justdefense counter hit zero frame especial move Ge`
 - 6× `Mirro Dream DildilFatalFury Assis`
-- … 1370 more
+- 6× `HAYPERDEFENSE JUSTDEFENSE zero FRAME NO especial Move Haoshoukukem do Mr Kara`
+- … 1322 more
 
 > Replay Theater: 150 dumped, 150 already known here, 0 candidates, 0 rebuilt, 128 carried (add-only), 128 total.
 
-_Generated 2026-12-20T14:37:51.492Z_
+_Generated 2026-12-21T05:01:50.473Z_
