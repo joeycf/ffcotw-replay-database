@@ -104,7 +104,10 @@ const DECOR_SUFFIX = new RegExp(
     String.raw`\s*\|\s*Fatal\s*Fury\s*:?\s*City\s*of\s*the\s*Wolves.*$`,
     // Trailing house style with no decoration character in front of it — the
     // ffCotwReplays shape. Anchored to the END so it cannot eat a matchup.
-    String.raw`\s+(?:FFCOTW\s+Replays?|High\s*Level\s*(?:Gameplay|Match|Replay|Games?|Action)|Level\s*Gameplay|Replay\s*Match|Ranked\s*Match)\s*!?\s*$`,
+    // ffCotwReplays' DLC-day form, first seen 2026-12-17 (Reina): "MadKof Reina
+    // VS Shunkichi Mr Karate New Character Gameplay". Left in, "New Character
+    // Gameplay" outweighs the real handle and mints a player of that name.
+    String.raw`\s+(?:FFCOTW\s+Replays?|New\s*Character\s*Gameplay|High\s*Level\s*(?:Gameplay|Match|Replay|Games?|Action)|Level\s*Gameplay|Replay\s*Match|Ranked\s*Match)\s*!?\s*$`,
     String.raw`\s*\(?\[?4K\]?\)?\s*$`,
     String.raw`\s*\(?\[?(?:HD|1080p|60fps)\]?\)?\s*$`,
   ].join('|'),
