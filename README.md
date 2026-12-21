@@ -127,7 +127,7 @@ major bump that its own notes place _inside_ Season 2.
 **Nothing folds.** 1.1.3 → 1.1.7 are five separately announced balance updates
 in six weeks; folding on Z would erase all five.
 
-## The roster is 34, plus 1 announced
+## The roster is 35
 
 Enumerated from SNK's own character index. Kim Kaphwan joined with Ver.3.2.2 on
 2026-09-18; the Tokyo Revengers pair, Manjiro "Mikey" Sano and Ken "Draken"
@@ -135,9 +135,9 @@ Ryuguji, with Ver.3.3.2 on 2026-10-19; and Laocorn (Laocorn Gaudeamus, from the
 1994 film) with Ver.3.4.1 on 2026-11-16. December's slot is Reina, the TEKKEN 8
 guest, named on SNK's **press** path on 2026-10-10 — a different feed from the
 game site's news CMS, which posted her reveal on 12-10. Her data shipped in
-Ver.3.5.3 (2026-12-14) and she unlocks on 2026-12-17; until then she is held in
-`UNRELEASED` (`scripts/expiries.ts`). Laocorn's accent came from the design
-handoff rather than being derived.
+Ver.3.5.3 (2026-12-14), she unlocked on 2026-12-17 and joined the roster on
+2026-12-21, which leaves `UNRELEASED` (`scripts/expiries.ts`) empty. Laocorn's
+accent came from the design handoff rather than being derived.
 
 A fighter the handoff predates gets an accent **derived** by the handoff's own
 method (the header of `design/handoff/tokens.css`): the anchor hue sampled from

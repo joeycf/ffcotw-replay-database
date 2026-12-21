@@ -1,6 +1,6 @@
 {
   "source": "https://www.snk-corp.co.jp/us/games/fatalfury-cotw/characters/",
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-21",
   "files": [
     {
       "id": "rock-howard",
@@ -782,6 +782,29 @@
         "figure": "body 1347×2414 → 349×626 at x2445",
         "bytes": 43710,
         "sha256": "10a9a9cd925e275a"
+      }
+    },
+    {
+      "id": "reina",
+      "page": "https://www.snk-corp.co.jp/us/games/fatalfury-cotw/characters/reina.php",
+      "enumeratedTile": "https://www.snk-corp.co.jp/us/games/fatalfury-cotw/characters/img/character_index_reina.webp",
+      "portrait": {
+        "source": "https://www.snk-corp.co.jp/us/games/fatalfury-cotw/characters/img/character_main_reina.webp",
+        "sourceDimensions": "2155×2500",
+        "dimensions": "512×683",
+        "crop": "bust 948×1264 at 574,21 on #DF90F9",
+        "figure": "head estimated at 45%,5% of body 1310×2430",
+        "bytes": 50752,
+        "sha256": "5199524015471581"
+      },
+      "splash": {
+        "source": "https://www.snk-corp.co.jp/us/games/fatalfury-cotw/characters/img/character_main_reina.webp",
+        "sourceDimensions": "2155×2500",
+        "dimensions": "2880×680",
+        "crop": "full body composed onto the hero's own 2880×680 ratio (2× the 1440×340 box, so object-cover crops nothing at desktop)",
+        "figure": "body 1310×2430 → 337×626 at x2457",
+        "bytes": 44412,
+        "sha256": "7d9d7003992b3684"
       }
     }
   ]

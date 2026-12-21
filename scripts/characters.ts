@@ -94,16 +94,16 @@ interface RosterEntry {
 }
 
 /**
- * Thirty-four released fighters. One more is announced and NOT here — she lives
- * in UNRELEASED in expiries.ts and arrives on release day: Reina, the TEKKEN 8
- * guest (December 17, 2026).
+ * Thirty-five released fighters. Reina, the TEKKEN 8 guest and Season 3's
+ * December slot, was the last to arrive (Ver.3.5.3, unlocked 2026-12-17);
+ * UNRELEASED in expiries.ts is empty until SNK names the next fighter.
  *
  * Laocorn's accent was already in the design handoff, so his promotion
  * (Ver.3.4.1) needed no derivation, as Kaphwan's did not. The Tokyo Revengers
  * pair were announced after the handoff; their tokens were DERIVED on
  * 2026-10-30 (see tokens.css), and Reina's was DERIVED on 2026-12-15, ahead of
- * her release. A roster id with no token still exits 1 here, which is the
- * intended behaviour.
+ * her release, so her promotion needed none either. A roster id with no token
+ * still exits 1 here, which is the intended behaviour.
  */
 const ROSTER: RosterEntry[] = [
   // ── Base roster (Early Access 2025-04-21) ────────────────────────────────
@@ -326,6 +326,28 @@ const ROSTER: RosterEntry[] = [
     // "LAO GUI"). No katakana or hangul spelling appears, and roster.ts would
     // key one to '' anyway.
     aliases: ['Laocorn Gaudeamus'],
+  },
+  // Ver.3.5.3's own patch page (Release Date: December 14, 2026): "New Playable
+  // Character: REINA". SNK's press release (2026-12-10) said December 17, the
+  // day she unlocked and the first uploads naming her appeared; the patch page
+  // is the date authority, as it was for Kaphwan, the Tokyo Revengers pair and
+  // Laocorn. The name is SNK's page title (reina.php "REINA"), which carries no
+  // surname.
+  {
+    id: 'reina',
+    name: 'Reina',
+    season: 3,
+    released: '2026-12-14',
+    // Measured 2026-12-21 over every raw title since 12-17: "Reina" ×90,
+    // "REINA" ×25, "reina" ×3 (one name, any case), always the fighter, never a
+    // handle. NOT 'Mishima': MISHIMA is a published bestOfFgc player (2
+    // records) whose two records an alias would drop, and the titles that call
+    // her Mishima are three nomiiAegis features ("Reina Mishima" ×2, "Mishima
+    // vs North Star" ×1) that parse to nothing either way. A scratch parse with
+    // the alias added 0 records and removed those 2, and it would swallow his
+    // handle in "REINA 🐺 MISHIMA VS …". NOT 'Reyna': it prefixes the featured
+    // player Reynald, and no title uses it. No katakana spelling appears.
+    aliases: [],
   },
 ];
 

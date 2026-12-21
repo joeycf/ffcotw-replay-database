@@ -115,12 +115,12 @@
      black Toman uniform, so the pair splits the gold family by LIGHTNESS. */
   --char-manjiro-sano: #F0E2B8;       /* DERIVED · pale-blond hair highlight #E9DDBE, S lifted .49→.65 off the steel/lilac whites; L .83 above band like andy — split by ΔL .27 from primary/ken-ryuguji, .31 from laocorn · 14.1:1 */
   --char-ken-ryuguji: #E4DC3B;        /* DERIVED · Toman embroidery gold, as sampled (3.8% of torso) — dH 9 from primary, 11 from laocorn, 16 marco, 17 tizoc, 23 vox · 12.7:1 */
-  /* Reina (TEKKEN 8 guest; data in Ver.3.5.3, unlocks 2026-12-17) arrived
+  /* Reina (TEKKEN 8 guest; data in Ver.3.5.3, unlocked 2026-12-17) arrived
      after this handoff. DERIVED 2026-12-15 in-session by the method above
      from SNK's character_otherimg_reina.webp, her "Purple Lightning": the
      violet-white bolt cores in its battle shot, cluster means #FFE6FE H302,
      #F5D8FF H285, #DFC0F5 H275 (rect 1570,505–1840,625). Picked by the user
-     from four candidates. A Claude Design session may replace it. She is
-     still UNRELEASED, so app.config.ts accents does not carry it yet. */
+     from four candidates. A Claude Design session may replace it. Promoted
+     2026-12-21, when app.config.ts accents took the same hex. */
   --char-reina: #DF90F9;              /* DERIVED · Purple Lightning orchid: anchored on the H285 core, snapped S 1→.90, L .92→.77 — HSL(285.1,.90,.77) / OKLCH(0.771 0.166 317.4); nearest gato dH 14.8 (ΔE_OK .042), mr-big dH 5.6 split by ΔL .13, nightmare-geese dH 8.2 · 8.2:1 */
 }

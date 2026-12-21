@@ -64,8 +64,9 @@ import type { Expiry } from '../types/index';
  * snk-corp.co.jp/us/press/2026/city-of-the-wolves-is-destined-for-revenge-in-
  * season-3-…/) names the schedule: Rick Strowd July, Duck King August, Kim
  * Kaphwan September, Laocorn November, with "mystery fighters slated for
- * release in October and December". Rick, Duck, Kaphwan, Mikey, Draken and
- * Laocorn have shipped and are on the roster; the rows below are what is left.
+ * release in October and December". Rick, Duck, Kaphwan, Mikey, Draken,
+ * Laocorn and Reina (the December slot) have shipped and are on the roster;
+ * UNRELEASED is empty until SNK names the next fighter.
  *
  * Kaphwan shipped on 2026-09-18 (Ver.3.2.2), twelve days before his
  * window-close row would have fired. The manual data:patch-check and
@@ -111,6 +112,12 @@ export const UNRELEASED: {
   note?: string;
   detect?: string[];
 }[] = [
+  // Reina, the December slot (TEKKEN 8 guest), shipped her data in Ver.3.5.3
+  // (patch page: December 14, 2026) and unlocked on 2026-12-17, the day her
+  // row fired; first footage that day (fatalFuryReplays "DLC: Reina Day 1"),
+  // and the residue gate named her in report.md. She was promoted on
+  // 2026-12-21; her row is gone. Her id is her name, like Laocorn's, so the
+  // id-is-the-common-name fixture in SELFTEST_ROWS already covers her.
   // Laocorn shipped with Ver.3.4.1 (patch page: November 16, 2026; first
   // footage 2026-11-19, when the residue gate named him in report.md) and was
   // promoted on 2026-12-15; his row is gone. His id-is-the-common-name fixture
@@ -119,39 +126,6 @@ export const UNRELEASED: {
   // Ver.3.3.2 on 2026-10-19 and was promoted on 2026-10-30; their rows are gone.
   // Their `detect` needles live on in SELFTEST_ROWS below, which is where the
   // nickname-not-id rule is proved.
-  //
-  // ── THE DECEMBER SLOT IS REINA, FROM TEKKEN 8 ───────────────────────────────
-  // This row was 's3-december-mystery' until 2026-12-15, an id no uploader
-  // would ever type, so the residue gate could never have seen her. SNK press
-  // 2026.10.10 ("From TEKKEN, Reina, aka the Purple Lightning, is coming to
-  // FATAL FURY: City of the Wolves!") named her "the previously secret December
-  // character"; press 2026.12.10 ("TEKKEN 8 newcomer Reina … Character trailer
-  // out now!") gave "a December 17, 2026 release date". An EXACT DAY, so the
-  // row fires on it, as the October pair's did. Ver.3.5.3 (Patch Note Release
-  // Date: December 14, 2026) already lists "New Playable Character: REINA":
-  // SNK ships the data in the patch and unlocks the fighter on the release
-  // Thursday. Precedent: 3.3.2 on 10-19, first Mikey/Draken uploads 10-22;
-  // 3.4.1 on 11-16, first Laocorn uploads 11-19.
-  //
-  // Her id is her name, so the gate's own needle ("reina") is the right one and
-  // she needs no `detect`. It is a substring match: a CotW title naming a
-  // "Reinaldo" would trip it too (none does), and so would a pre-release Reina
-  // video long enough to parse (the one CotW-marked so far, Dhb1z2gnfI4 on
-  // 11-27, is a 55 s short). Either costs one dismissed warning.
-  {
-    id: 'reina',
-    releases: '2026-12-17',
-    // Already in design/handoff/tokens.css: DERIVED in-session on 2026-12-15,
-    // not from the handoff. The action text below says so either way.
-    accent: '#DF90F9',
-    note:
-      'Season 3, the December slot: Reina from TEKKEN 8 (a Bandai Namco collaboration), ' +
-      'available DECEMBER 17, 2026 per SNK press 2026-12-10; her data shipped in Ver.3.5.3 ' +
-      '(2026-12-14). SNK pages her as characters/reina.php, title "REINA", so the id is ' +
-      'the slug. NOT "Mishima": MISHIMA is a published player handle here (2 records), and ' +
-      'the official name carries no surname. NOT "Reyna": it prefixes the featured player ' +
-      'Reynald. Mine her aliases from titles once footage exists.',
-  },
 ];
 
 /**

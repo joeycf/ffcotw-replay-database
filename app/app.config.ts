@@ -51,8 +51,8 @@ import type { GameConfig } from '@engine/types';
  * and were promoted when they shipped. Mikey and Draken (Ver.3.3.2, 2026-10-19)
  * were announced after the handoff, so their two accents are DERIVED in-session
  * by the handoff's own method — see tokens.css. So is Reina's (--char-reina,
- * 2026-12-15), which is deliberately ABSENT here: she is announced but not yet
- * playable (December 17, 2026) and waits in UNRELEASED until she ships.
+ * 2026-12-15), written while she was announced; she was promoted when she
+ * shipped (Ver.3.5.3, unlocked 2026-12-17).
  */
 export default defineAppConfig({
   game: {
@@ -83,7 +83,7 @@ export default defineAppConfig({
     },
     // No GameStatsPanels override ships, so the stats page's `beside-timeline`
     // anchor is empty — give the meta-over-time chart the whole row and, with
-    // the room, plot the top 8 of a 34-fighter roster.
+    // the room, plot the top 8 of a 35-fighter roster.
     stats: {
       metaTimelineTopN: 8,
       metaTimelineFullWidth: true,
@@ -152,6 +152,8 @@ export default defineAppConfig({
       'ken-ryuguji': '#E4DC3B',
       // From the handoff (tokens.css --char-laocorn), not derived.
       laocorn: '#D4AF37',
+      // DERIVED 2026-12-15, not from the handoff — see tokens.css.
+      reina: '#DF90F9',
     },
     // Order matters: SourceBadge styles by index (0 = filled primary,
     // 1 = secondary outline, 2+ = warning outline). Ids mirror
@@ -242,10 +244,9 @@ export default defineAppConfig({
     // one every release so a gap gets PROMOTED to a real link the release after
     // they add it, instead of rotting as a hub fallback forever.
     //
-    // reina is listed although she is not on our roster yet: the day the
-    // UNRELEASED gate promotes her, the null is already here and her band cannot
-    // ship a dead link on day one. laocorn's, kim-kaphwan's and the Tokyo
-    // Revengers pair's nulls got there the same way. The live verifier is dark
+    // reina's null went in while she was still UNRELEASED, so her band could
+    // not ship a dead link on promotion day; laocorn's, kim-kaphwan's and the
+    // Tokyo Revengers pair's got there the same way. The live verifier is dark
     // (a 429 challenge), so a null leaves only on a browser hand check recorded
     // in the engine's scripts/comboforge-verified.json.
     comboforge: {
