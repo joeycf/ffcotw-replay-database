@@ -640,6 +640,10 @@
     "handle": "Assis FT10 Hard Lev"
   },
   {
+    "id": "assiskof",
+    "handle": "ASSISKOF"
+  },
+  {
     "id": "asuru",
     "handle": "ASURU"
   },
@@ -5032,6 +5036,10 @@
     "handle": "️ KIMDONJUAN"
   },
   {
+    "id": "kimie",
+    "handle": "KIMIE"
+  },
+  {
     "id": "kimmer",
     "handle": "Kimmer"
   },
@@ -5539,7 +5547,7 @@
   },
   {
     "id": "lauyagami",
-    "handle": "LAUYAGAMI"
+    "handle": "Lauyagami"
   },
   {
     "id": "layec",
@@ -5858,6 +5866,10 @@
   {
     "id": "lumpy",
     "handle": "Lumpy"
+  },
+  {
+    "id": "lusefi",
+    "handle": "LUSEFI"
   },
   {
     "id": "lutang",
