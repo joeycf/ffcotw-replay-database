@@ -1588,7 +1588,7 @@
   },
   {
     "id": "cmptdmsc",
-    "handle": "CMPTDMSC"
+    "handle": "CmptdMsc"
   },
   {
     "id": "coach",
@@ -1705,6 +1705,10 @@
   {
     "id": "crazy-match-oturuko1955",
     "handle": "Crazy Match! Oturuko1955"
+  },
+  {
+    "id": "crazycrazy",
+    "handle": "Crazycrazy"
   },
   {
     "id": "creation",
@@ -2908,7 +2912,7 @@
   },
   {
     "id": "ferno",
-    "handle": "ferno"
+    "handle": "Ferno"
   },
   {
     "id": "ferps",
@@ -4346,6 +4350,10 @@
     "handle": "Irohn"
   },
   {
+    "id": "ironhand",
+    "handle": "IRONHAND"
+  },
+  {
     "id": "isdd",
     "handle": "ISDD"
   },
@@ -5562,6 +5570,10 @@
     "handle": "Lcode"
   },
   {
+    "id": "le0nidas",
+    "handle": "Le0nidas"
+  },
+  {
     "id": "leffen",
     "handle": "Leffen",
     "featured": true,
@@ -5932,6 +5944,10 @@
     "handle": "MAGNUM"
   },
   {
+    "id": "mago",
+    "handle": "Mago"
+  },
+  {
     "id": "mahoney",
     "handle": "MAHONEY"
   },
@@ -6078,6 +6094,10 @@
   {
     "id": "maurik11111",
     "handle": "maurik11111"
+  },
+  {
+    "id": "max",
+    "handle": "MAX"
   },
   {
     "id": "maximanohito",
