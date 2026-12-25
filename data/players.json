@@ -1144,6 +1144,10 @@
     "handle": "Breo"
   },
   {
+    "id": "brokembad",
+    "handle": "BrokemBad"
+  },
+  {
     "id": "broly",
     "handle": "BROLY"
   },
@@ -2917,6 +2921,10 @@
   {
     "id": "ferps",
     "handle": "FERPS"
+  },
+  {
+    "id": "ferxxxo",
+    "handle": "FERXXXO"
   },
   {
     "id": "fever",
@@ -5960,6 +5968,10 @@
     "handle": "MainManSWE"
   },
   {
+    "id": "majinvenus",
+    "handle": "MajinVenus"
+  },
+  {
     "id": "majorboy",
     "handle": "MAJORBOY"
   },
@@ -7255,7 +7267,7 @@
   },
   {
     "id": "pachikichi",
-    "handle": "PACHIKICHI"
+    "handle": "Pachikichi"
   },
   {
     "id": "pakal",
@@ -7655,6 +7667,10 @@
   {
     "id": "profe",
     "handle": "Profe"
+  },
+  {
+    "id": "professor",
+    "handle": "PROFESSOR"
   },
   {
     "id": "profss",

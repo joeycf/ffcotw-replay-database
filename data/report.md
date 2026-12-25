@@ -1,28 +1,28 @@
 # CotW pipeline report
 
-- **5649** published records · **2391** players · **35** fighters
-- **696** pending review item(s) — absent from the site, never guessed
+- **5662** published records · **2395** players · **35** fighters
+- **697** pending review item(s) — absent from the site, never guessed
 - **0** duplicate id(s) resolved by intake precedence
 
 ## Per intake
 
 | intake | raw uploads | CotW-marked | parsed | published |
 | --- | ---: | ---: | ---: | ---: |
-| fatalFuryReplays | 6971 | 1639 | 1631 | 1631 |
-| wolfFgc | 2129 | 1473 | 1429 | 1429 |
+| fatalFuryReplays | 6976 | 1643 | 1635 | 1635 |
+| wolfFgc | 2133 | 1477 | 1433 | 1433 |
 | svcHighlights | 790 | 737 | 706 | 706 |
-| ffCotwReplays | 834 | 833 | 708 | 708 |
-| bestOfSnk | 619 | 317 | 299 | 299 |
-| cotwReplays | 210 | 210 | 180 | 180 |
-| nomiiAegis | 500 | 460 | 198 | 198 |
-| bestOfFgc | 1543 | 368 | 347 | 347 |
-| dildilFatalFury | 2990 | 2234 | 23 | 23 |
+| ffCotwReplays | 835 | 834 | 709 | 709 |
+| bestOfSnk | 620 | 318 | 300 | 300 |
+| cotwReplays | 211 | 211 | 181 | 181 |
+| nomiiAegis | 502 | 462 | 200 | 200 |
+| bestOfFgc | 1544 | 368 | 347 | 347 |
+| dildilFatalFury | 2995 | 2239 | 23 | 23 |
 | evoEvents | 2846 | 103 | 0 | 0 |
 | replayTheater | — | — | — | 128 |
 
 ## Tournament placements — Liquipedia Tier 1–2, CC BY-SA 3.0
 
-84 events with placements read; 46 of 2391 registry players carry a title (65 wins). 19 placed names are not in the registry yet — they are featured the day a replay of theirs is ingested, unless listed below as needing a human.
+84 events with placements read; 46 of 2395 registry players carry a title (65 wins). 19 placed names are not in the registry yet — they are featured the day a replay of theirs is ingested, unless listed below as needing a human.
 
 **Titled:** `xiaohai` 9W/1R · `elmaza` 5W/4R · `go1` 6W/3R · `didimokof` 3W/3R · `darkangel` 4W/1R · `nemo` 1W/4R · `poongko` 1W/4R · `score` 2W/3R · `fenritti` 2W/2R · `kindevu` 0W/4R · `kojikog` 2W/2R · `laggia` 3W/1R · `zjz` 2W/2R · `abao` 2W/1R · `kula` 3W/0R · `lokof` 1W/2R · `reynald` 0W/3R · `thegio` 1W/2R · `abuomar` 1W/1R · `basher` 1W/1R · `dai` 1W/1R · `frezzer` 2W/0R · `neku` 1W/1R · `pangma` 2W/0R · `shadow-x` 1W/1R · `sharkurien` 0W/2R · `tamago` 1W/1R · `alex` 0W/1R · `alfinete` 1W/0R · `alioune` 0W/1R · `arusu` 0W/1R · `boros` 0W/1R · `cientifikof` 1W/0R · `diaphone` 1W/0R · `iceskyrain` 0W/1R · `javier-yagami` 0W/1R · `kaiser666` 1W/0R · `leffen` 0W/1R · `mok` 1W/0R · `monib` 0W/1R · `pida` 0W/1R · `rigosam` 0W/1R · `rondun` 0W/1R · `seis-mx` 1W/0R · `sosicknashfan` 1W/0R · `xyzzy` 1W/0R
 
@@ -43,12 +43,12 @@
 
 ## Misses
 
-- `no-marker` — 11058
-- `vs-count` — 856
-- `no-char` — 695
+- `no-marker` — 11060
+- `vs-count` — 857
+- `no-char` — 696
 - `no-vs` — 622
-- `no-handle` — 371
-- `too-short` — 278
+- `no-handle` — 373
+- `too-short` — 279
 - `before-floor` — 30
 - `slot-ambiguous` — 1
 
@@ -97,8 +97,8 @@ line with its literal text, instead of vanishing into a silently shorter side.
 - 6× `Treining Hayperdefense Justdefense counter hit zero frame especial move Ge`
 - 6× `Mirro Dream DildilFatalFury Assis`
 - 6× `HAYPERDEFENSE JUSTDEFENSE zero FRAME NO especial Move Haoshoukukem do Mr Kara`
-- … 1336 more
+- … 1340 more
 
 > Replay Theater: 150 dumped, 150 already known here, 0 candidates, 0 rebuilt, 128 carried (add-only), 128 total.
 
-_Generated 2026-12-24T15:45:51.828Z_
+_Generated 2026-12-25T15:47:21.635Z_
