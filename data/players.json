@@ -1376,6 +1376,10 @@
     "handle": "CELFCOOL"
   },
   {
+    "id": "cerebro",
+    "handle": "CEREBRO"
+  },
+  {
     "id": "cesar21",
     "handle": "CESAR21"
   },
@@ -3116,6 +3120,10 @@
     "handle": "FT2 #ranqueadas2026 Training Kim"
   },
   {
+    "id": "fukuro",
+    "handle": "FUKURO"
+  },
+  {
     "id": "fumi",
     "handle": "FUMI"
   },
@@ -3520,7 +3528,7 @@
   },
   {
     "id": "goodman1457",
-    "handle": "Goodman1457"
+    "handle": "goodman1457"
   },
   {
     "id": "googy",
@@ -4854,6 +4862,10 @@
   {
     "id": "kaluarclon",
     "handle": "Kaluarclon"
+  },
+  {
+    "id": "kamijones",
+    "handle": "KamiJones"
   },
   {
     "id": "kamijonse",
@@ -8314,6 +8326,10 @@
     "handle": "SAICXSAN"
   },
   {
+    "id": "saik",
+    "handle": "SAIK"
+  },
+  {
     "id": "saisak",
     "handle": "Saisak"
   },
@@ -8728,6 +8744,10 @@
   {
     "id": "sho",
     "handle": "Sho"
+  },
+  {
+    "id": "shoaib-lodhi",
+    "handle": "Shoaib Lodhi"
   },
   {
     "id": "shougo",
@@ -9167,6 +9187,10 @@
   {
     "id": "supremus2d",
     "handle": "SUPREMUS2D"
+  },
+  {
+    "id": "sushi",
+    "handle": "SUSHI"
   },
   {
     "id": "sutaadasuto",
