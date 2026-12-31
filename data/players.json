@@ -2874,6 +2874,10 @@
     "handle": "FELIZ NATAL"
   },
   {
+    "id": "felizanonovo",
+    "handle": "FelizAnoNovo"
+  },
+  {
     "id": "feliznatal",
     "handle": "FelizNatal"
   },
@@ -4633,6 +4637,10 @@
     "handle": "JoeBrew"
   },
   {
+    "id": "john-rock",
+    "handle": "JOHN ROCK"
+  },
+  {
     "id": "johny",
     "handle": "Johny"
   },
@@ -5591,7 +5599,7 @@
   },
   {
     "id": "lastshadow",
-    "handle": "LASTSHADOW"
+    "handle": "LastShadow"
   },
   {
     "id": "lau-yagami",
@@ -6728,6 +6736,10 @@
   {
     "id": "nacho",
     "handle": "NACHO"
+  },
+  {
+    "id": "nacho-maldad",
+    "handle": "NACHO MALDAD"
   },
   {
     "id": "nachomaldad",
@@ -10454,7 +10466,7 @@
   },
   {
     "id": "yuki",
-    "handle": "️ YUKI"
+    "handle": "YUKI"
   },
   {
     "id": "yukichi",
